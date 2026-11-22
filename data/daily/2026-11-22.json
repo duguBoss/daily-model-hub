@@ -1,0 +1,109 @@
+{
+  "recordDate": "2026-11-22",
+  "source": "https://huggingface.co/models?sort=trending",
+  "limit": 5,
+  "models": [
+    {
+      "rank": 1,
+      "recordDate": "2026-11-22",
+      "modelCard": "assets/huggingface_model_cards/2026-11-22/01-thinkingmachines-inkling-2-mini.png",
+      "modelName": "thinkingmachines/Inkling-2-Mini",
+      "modelDescription": "Thinking Machines 开发的 Inkling-2-Mini 是一款轻量级 AI 模型。该模型旨在平衡计算效率与响应性能，适合部署在对资源有限制的边缘设备或本地环境中。它主要用于文本生成、基础推理及各类轻量级辅助任务，能够为开发者提供快速的交互式体验，特别适用于需要低延迟处理的实际应用场景。",
+      "sourceDescription": "<img src=\"https://cdn-uploads.huggingface.co/production/uploads/630e8f0bf6f6d700f50ebd2e/AvmDwmrWRMnKjOWvmLieg.png\" style=\"display: block;margin-left: auto;margin-right: auto;width: 30%;\">",
+      "modelUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "cardSummary": "",
+      "author": "thinkingmachines",
+      "downloads": 7944,
+      "likes": 3000,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-11-21T22:23:18.000Z",
+      "numParameters": 26388646440,
+      "availableInferenceProviders": [
+        {
+          "provider": "openrouter",
+          "modelStatus": "live",
+          "providerStatus": "staging",
+          "providerId": "thinkingmachines/inkling-2-mini",
+          "task": "conversational",
+          "features": {
+            "structuredOutput": true,
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": true,
+          "isFastestThroughput": true,
+          "isModelAuthor": false,
+          "tokensPerSecond": 41.388369547025995,
+          "pricingOutput": 0.3
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "recordDate": "2026-11-22",
+      "modelCard": "assets/huggingface_model_cards/2026-11-22/02-unsloth-inkling-2-mini-gguf.png",
+      "modelName": "unsloth/Inkling-2-Mini-GGUF",
+      "modelDescription": "这是 Unsloth 针对 Inkling-2-Mini 提供的 GGUF 量化版本。通过引入 Unsloth 的动态优化技术，该版本显著降低了模型在推理时的内存占用，并提升了在 CPU 和 GPU 上的运行速度。该模型主要面向希望在本地消费级硬件上高效部署该 AI 模型的用户，便于在各种终端设备中进行集成与开发测试。",
+      "sourceDescription": "<div> <p style=\"margin-top: 0;margin-bottom: 0;\"> <em>See <a href=\"https://unsloth.ai/docs/basics/unsloth-dynamic-v3.0-gguf\">Unsloth Dynamic 3.0 GGUFs</a> for our quantization benchmarks.</em> </p> <div style=\"display: flex; gap: 5px; align-items: center; \"> <a href=\"https://github.com/unslothai/unsloth/\"> <img src=\"https://github.com/unslothai/unsloth/raw/main/images/unsloth%20new%20logo.png\" width=\"133\"> </a> <a href=\"https://discord.gg/unsloth\"> <img src=\"https://github.com/unslothai/unsloth/raw/main/images/Discord%20button.png\" width=\"173\"> </a> <a href=\"inkling-2-mini\"> <img src=\"https://raw.githubusercontent.com/unslothai/unsloth/refs/heads/main/images/documentation%20green%20button.png\" width=\"143\"> </a> </div> </div>",
+      "modelUrl": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "cardSummary": "",
+      "author": "unsloth",
+      "downloads": 238152,
+      "likes": 627,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-11-21T08:35:20.000Z",
+      "numParameters": 26070390272,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 3,
+      "recordDate": "2026-11-22",
+      "modelCard": "assets/huggingface_model_cards/2026-11-22/03-tencent-hy4-flash.png",
+      "modelName": "tencent/Hy4-flash",
+      "modelDescription": "腾讯推出的 Hy4-flash 是一款专注于处理速度与推理性能的模型。作为一款高性能轻量级产品，该模型针对高并发场景进行了优化，旨在提供卓越的响应速度和准确性。它广泛适用于需要即时反馈的 AI 助理、自动化内容生成及其他对实时性要求极高的自然语言处理任务，能够有效降低业务计算成本。",
+      "sourceDescription": "<p align=\"left\"> <a href=\"https://huggingface.co/tencent/Hy4-flash/blob/main/README CN.md\">中文</a>&nbsp;｜&nbsp;English </p> <br>",
+      "modelUrl": "https://huggingface.co/tencent/Hy4-flash",
+      "cardSummary": "",
+      "author": "tencent",
+      "downloads": 5588,
+      "likes": 547,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-11-19T11:25:34.000Z",
+      "numParameters": 220251201958,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 4,
+      "recordDate": "2026-11-22",
+      "modelCard": "assets/huggingface_model_cards/2026-11-22/04-inworld-voice-isolator.png",
+      "modelName": "inworld/voice-isolator",
+      "modelDescription": "Inworld 提供的 Voice-isolator 模型专门用于音频处理领域。该模型的核心能力是从复杂的环境音或背景杂音中精确分离出清晰的人声。它在语音识别前处理、实时语音通信优化及各类涉及音频降噪的应用场景中表现出色，能有效提升下游语音处理任务的准确性，适用于智能交互和音频编辑系统。",
+      "sourceDescription": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://huggingface.co/inworld/voice-isolator/resolve/main/docs/assets/inworld-logo-white.svg\"> <img src=\"https://huggingface.co/inworld/voice-isolator/resolve/main/docs/assets/inworld-logo-black.svg\" alt=\"Inworld\" width=\"220\"> </picture> </p>",
+      "modelUrl": "https://huggingface.co/inworld/voice-isolator",
+      "cardSummary": "",
+      "author": "inworld",
+      "downloads": 0,
+      "likes": 520,
+      "pipelineTag": "audio-to-audio",
+      "lastModified": "2026-11-14T02:14:37.000Z",
+      "numParameters": null,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 5,
+      "recordDate": "2026-11-22",
+      "modelCard": "assets/huggingface_model_cards/2026-11-22/05-lightricks-ltx-2-5.png",
+      "modelName": "Lightricks/LTX-2.5",
+      "modelDescription": "Lightricks 开发的 LTX-2.5 是一款专注于视觉媒体生成的 AI 模型。该模型具备较强的图像或视频处理能力，旨在为数字内容创作提供技术支持。LTX-2.5 适用于自动化视觉内容生成、图像风格化及各类创意编辑工作流，通过高效的生成机制帮助用户快速处理和创作高质量的多媒体内容，并优化了模型的授权与使用规范。",
+      "sourceDescription": "<!-- LTX-2.5 model card — license-first redesign. YAML frontmatter above kept intact. -->",
+      "modelUrl": "https://huggingface.co/Lightricks/LTX-2.5",
+      "cardSummary": "",
+      "author": "Lightricks",
+      "downloads": 3000544,
+      "likes": 12946,
+      "pipelineTag": "image-to-video",
+      "lastModified": "2026-10-11T07:00:53.000Z",
+      "numParameters": null,
+      "availableInferenceProviders": []
+    }
+  ]
+}

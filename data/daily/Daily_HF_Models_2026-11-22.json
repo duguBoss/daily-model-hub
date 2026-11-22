@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-22",
+  "title": "🔥Inkling重磅发布开发的是一款能力再升级",
+  "covers": [
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-22/01-thinkingmachines-inkling-2-mini.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-22/02-unsloth-inkling-2-mini-gguf.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-22/03-tencent-hy4-flash.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-22/04-inworld-voice-isolator.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-22/05-lightricks-ltx-2-5.png"
+  ],
+  "songs": [
+    {
+      "name": "Inkling-2-Mini",
+      "artist": "thinkingmachines"
+    },
+    {
+      "name": "Inkling-2-Mini-GGUF",
+      "artist": "unsloth"
+    },
+    {
+      "name": "Hy4-flash",
+      "artist": "tencent"
+    },
+    {
+      "name": "voice-isolator",
+      "artist": "inworld"
+    },
+    {
+      "name": "LTX-2.5",
+      "artist": "Lightricks"
+    }
+  ],
+  "weixin_html": "<section data-side-margin=\"0\" style=\"margin:0;padding:0;width:100%;box-sizing:border-box;background-color:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.75;color:#1f2937;overflow:hidden;\"><section style=\"margin:0;padding:0;width:100%;\"><img src=\"https://mmbiz.qpic.cn/mmbiz_gif/xm1dT1jCe8lIO3P2oFVtd1x040PKGCRPN033gUTrHQQz0Licdqug5X1QgUPQBRCicoTqdYMrpgk7etibXLkK9rwcg/0?wx_fmt=gif&amp;from=appmsg\" alt=\"关注提示\" style=\"display:block;width:100%;height:auto;border:0;\" /></section><section style=\"margin:0;padding:24px 0 8px;background:linear-gradient(180deg,#fff8f1 0%,#ffffff 100%);\"><section style=\"margin:0;padding:0 16px 20px;\"><p style=\"margin:0 0 10px;font-size:12px;line-height:1.4;color:#f97316;letter-spacing:0.08em;font-weight:700;text-transform:uppercase;\">Daily Model Hub</p><h1 style=\"margin:0;font-size:22px;line-height:1.4;color:#111827;font-weight:800;\">每日精选HuggingFace热门模型</h1><p style=\"margin:12px 0 0;font-size:13px;line-height:1.6;color:#6b7280;\">2026-11-22 · Hugging Face 热门模型速览</p></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#1 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-22/01-thinkingmachines-inkling-2-mini.png\" alt=\"thinkingmachines/Inkling-2-Mini\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">thinkingmachines/Inkling-2-Mini</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Thinking Machines 开发的 Inkling-2-Mini 是一款轻量级 AI 模型。该模型旨在平衡计算效率与响应性能，适合部署在对资源有限制的边缘设备或本地环境中。它主要用于文本生成、基础推理及各类轻量级辅助任务，能够为开发者提供快速的交互式体验，特别适用于需要低延迟处理的实际应用场景。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#2 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-22/02-unsloth-inkling-2-mini-gguf.png\" alt=\"unsloth/Inkling-2-Mini-GGUF\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">unsloth/Inkling-2-Mini-GGUF</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">这是 Unsloth 针对 Inkling-2-Mini 提供的 GGUF 量化版本。通过引入 Unsloth 的动态优化技术，该版本显著降低了模型在推理时的内存占用，并提升了在 CPU 和 GPU 上的运行速度。该模型主要面向希望在本地消费级硬件上高效部署该 AI 模型的用户，便于在各种终端设备中进行集成与开发测试。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#3 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-22/03-tencent-hy4-flash.png\" alt=\"tencent/Hy4-flash\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">tencent/Hy4-flash</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">腾讯推出的 Hy4-flash 是一款专注于处理速度与推理性能的模型。作为一款高性能轻量级产品，该模型针对高并发场景进行了优化，旨在提供卓越的响应速度和准确性。它广泛适用于需要即时反馈的 AI 助理、自动化内容生成及其他对实时性要求极高的自然语言处理任务，能够有效降低业务计算成本。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#4 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-22/04-inworld-voice-isolator.png\" alt=\"inworld/voice-isolator\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">inworld/voice-isolator</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Inworld 提供的 Voice-isolator 模型专门用于音频处理领域。该模型的核心能力是从复杂的环境音或背景杂音中精确分离出清晰的人声。它在语音识别前处理、实时语音通信优化及各类涉及音频降噪的应用场景中表现出色，能有效提升下游语音处理任务的准确性，适用于智能交互和音频编辑系统。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#5 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-22/05-lightricks-ltx-2-5.png\" alt=\"Lightricks/LTX-2.5\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">Lightricks/LTX-2.5</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Lightricks 开发的 LTX-2.5 是一款专注于视觉媒体生成的 AI 模型。该模型具备较强的图像或视频处理能力，旨在为数字内容创作提供技术支持。LTX-2.5 适用于自动化视觉内容生成、图像风格化及各类创意编辑工作流，通过高效的生成机制帮助用户快速处理和创作高质量的多媒体内容，并优化了模型的授权与使用规范。</p></section></section></section><section style=\"margin:0;padding:0;width:100%;\"><img src=\"https://mmbiz.qpic.cn/mmbiz_gif/qHfXxy1pes1eXWicJWxHTLGxL323Gh029A2JkOLQP3EibEUYlkLeB2vgvuhnUoyqoPg1etjxySFodeOgR45dHqS2s2kZ8KyjA65MCPMPbBBGo/0?wx_fmt=gif\" alt=\"底部引导\" style=\"display:block;width:100%;height:auto;border:0;\" /></section></section>",
+  "generation": {
+    "ai_enabled": true,
+    "ai_success": true,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite-preview",
+    "error": "",
+    "fallback_used": false,
+    "model_count": 5,
+    "generated_at": "2026-11-22T01:56:27.077061"
+  },
+  "source_top_urls": [
+    "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+    "https://huggingface.co/tencent/Hy4-flash",
+    "https://huggingface.co/inworld/voice-isolator",
+    "https://huggingface.co/Lightricks/LTX-2.5"
+  ],
+  "new_urls": [
+    "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+    "https://huggingface.co/tencent/Hy4-flash",
+    "https://huggingface.co/inworld/voice-isolator",
+    "https://huggingface.co/Lightricks/LTX-2.5"
+  ],
+  "models": [
+    {
+      "id": "hf-2026-11-22-01",
+      "rank": 1,
+      "name": "thinkingmachines/Inkling-2-Mini",
+      "description": "Thinking Machines 开发的 Inkling-2-Mini 是一款轻量级 AI 模型。该模型旨在平衡计算效率与响应性能，适合部署在对资源有限制的边缘设备或本地环境中。它主要用于文本生成、基础推理及各类轻量级辅助任务，能够为开发者提供快速的交互式体验，特别适用于需要低延迟处理的实际应用场景。",
+      "source_description": "<img src=\"https://cdn-uploads.huggingface.co/production/uploads/630e8f0bf6f6d700f50ebd2e/AvmDwmrWRMnKjOWvmLieg.png\" style=\"display: block;margin-left: auto;margin-right: auto;width: 30%;\">",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-11-22/01-thinkingmachines-inkling-2-mini.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-22/01-thinkingmachines-inkling-2-mini.png"
+    },
+    {
+      "id": "hf-2026-11-22-02",
+      "rank": 2,
+      "name": "unsloth/Inkling-2-Mini-GGUF",
+      "description": "这是 Unsloth 针对 Inkling-2-Mini 提供的 GGUF 量化版本。通过引入 Unsloth 的动态优化技术，该版本显著降低了模型在推理时的内存占用，并提升了在 CPU 和 GPU 上的运行速度。该模型主要面向希望在本地消费级硬件上高效部署该 AI 模型的用户，便于在各种终端设备中进行集成与开发测试。",
+      "source_description": "<div> <p style=\"margin-top: 0;margin-bottom: 0;\"> <em>See <a href=\"https://unsloth.ai/docs/basics/unsloth-dynamic-v3.0-gguf\">Unsloth Dynamic 3.0 GGUFs</a> for our quantization benchmarks.</em> </p> <div style=\"display: flex; gap: 5px; align-items: center; \"> <a href=\"https://github.com/unslothai/unsloth/\"> <img src=\"https://github.com/unslothai/unsloth/raw/main/images/unsloth%20new%20logo.png\" width=\"133\"> </a> <a href=\"https://discord.gg/unsloth\"> <img src=\"https://github.com/unslothai/unsloth/raw/main/images/Discord%20button.png\" width=\"173\"> </a> <a href=\"inkling-2-mini\"> <img src=\"https://raw.githubusercontent.com/unslothai/unsloth/refs/heads/main/images/documentation%20green%20button.png\" width=\"143\"> </a> </div> </div>",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-11-22/02-unsloth-inkling-2-mini-gguf.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-22/02-unsloth-inkling-2-mini-gguf.png"
+    },
+    {
+      "id": "hf-2026-11-22-03",
+      "rank": 3,
+      "name": "tencent/Hy4-flash",
+      "description": "腾讯推出的 Hy4-flash 是一款专注于处理速度与推理性能的模型。作为一款高性能轻量级产品，该模型针对高并发场景进行了优化，旨在提供卓越的响应速度和准确性。它广泛适用于需要即时反馈的 AI 助理、自动化内容生成及其他对实时性要求极高的自然语言处理任务，能够有效降低业务计算成本。",
+      "source_description": "<p align=\"left\"> <a href=\"https://huggingface.co/tencent/Hy4-flash/blob/main/README CN.md\">中文</a>&nbsp;｜&nbsp;English </p> <br>",
+      "url": "https://huggingface.co/tencent/Hy4-flash",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-11-22/03-tencent-hy4-flash.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-22/03-tencent-hy4-flash.png"
+    },
+    {
+      "id": "hf-2026-11-22-04",
+      "rank": 4,
+      "name": "inworld/voice-isolator",
+      "description": "Inworld 提供的 Voice-isolator 模型专门用于音频处理领域。该模型的核心能力是从复杂的环境音或背景杂音中精确分离出清晰的人声。它在语音识别前处理、实时语音通信优化及各类涉及音频降噪的应用场景中表现出色，能有效提升下游语音处理任务的准确性，适用于智能交互和音频编辑系统。",
+      "source_description": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://huggingface.co/inworld/voice-isolator/resolve/main/docs/assets/inworld-logo-white.svg\"> <img src=\"https://huggingface.co/inworld/voice-isolator/resolve/main/docs/assets/inworld-logo-black.svg\" alt=\"Inworld\" width=\"220\"> </picture> </p>",
+      "url": "https://huggingface.co/inworld/voice-isolator",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-11-22/04-inworld-voice-isolator.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-22/04-inworld-voice-isolator.png"
+    },
+    {
+      "id": "hf-2026-11-22-05",
+      "rank": 5,
+      "name": "Lightricks/LTX-2.5",
+      "description": "Lightricks 开发的 LTX-2.5 是一款专注于视觉媒体生成的 AI 模型。该模型具备较强的图像或视频处理能力，旨在为数字内容创作提供技术支持。LTX-2.5 适用于自动化视觉内容生成、图像风格化及各类创意编辑工作流，通过高效的生成机制帮助用户快速处理和创作高质量的多媒体内容，并优化了模型的授权与使用规范。",
+      "source_description": "<!-- LTX-2.5 model card — license-first redesign. YAML frontmatter above kept intact. -->",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-11-22/05-lightricks-ltx-2-5.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-22/05-lightricks-ltx-2-5.png"
+    }
+  ]
+}
