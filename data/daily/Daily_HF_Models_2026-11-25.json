@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-25",
+  "title": "🔥Inkling重磅发布推出的是一款能力再升级",
+  "covers": [
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-25/01-thinkingmachines-inkling-2-mini.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-25/02-unsloth-inkling-2-mini-gguf.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-25/03-inworld-voice-isolator.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-25/04-atomicchat-inkling-2-mini-uncensored-gguf.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-25/05-sulphurai-sulphur-3.png"
+  ],
+  "songs": [
+    {
+      "name": "Inkling-2-Mini",
+      "artist": "thinkingmachines"
+    },
+    {
+      "name": "Inkling-2-Mini-GGUF",
+      "artist": "unsloth"
+    },
+    {
+      "name": "voice-isolator",
+      "artist": "inworld"
+    },
+    {
+      "name": "Inkling-2-Mini-Uncensored-GGUF",
+      "artist": "AtomicChat"
+    },
+    {
+      "name": "Sulphur-3",
+      "artist": "SulphurAI"
+    }
+  ],
+  "weixin_html": "<section data-side-margin=\"0\" style=\"margin:0;padding:0;width:100%;box-sizing:border-box;background-color:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.75;color:#1f2937;overflow:hidden;\"><section style=\"margin:0;padding:0;width:100%;\"><img src=\"https://mmbiz.qpic.cn/mmbiz_gif/xm1dT1jCe8lIO3P2oFVtd1x040PKGCRPN033gUTrHQQz0Licdqug5X1QgUPQBRCicoTqdYMrpgk7etibXLkK9rwcg/0?wx_fmt=gif&amp;from=appmsg\" alt=\"关注提示\" style=\"display:block;width:100%;height:auto;border:0;\" /></section><section style=\"margin:0;padding:24px 0 8px;background:linear-gradient(180deg,#fff8f1 0%,#ffffff 100%);\"><section style=\"margin:0;padding:0 16px 20px;\"><p style=\"margin:0 0 10px;font-size:12px;line-height:1.4;color:#f97316;letter-spacing:0.08em;font-weight:700;text-transform:uppercase;\">Daily Model Hub</p><h1 style=\"margin:0;font-size:22px;line-height:1.4;color:#111827;font-weight:800;\">每日精选HuggingFace热门模型</h1><p style=\"margin:12px 0 0;font-size:13px;line-height:1.6;color:#6b7280;\">2026-11-25 · Hugging Face 热门模型速览</p></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#1 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-25/01-thinkingmachines-inkling-2-mini.png\" alt=\"thinkingmachines/Inkling-2-Mini\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">thinkingmachines/Inkling-2-Mini</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Thinking Machines 推出的 Inkling 2 Mini 是一款轻量化的大语言模型。该模型旨在平衡性能与资源占用，适合部署在算力受限的环境中。其主要定位于通用文本处理任务，通过高效的参数设计，为用户提供快速、稳定的自然语言理解与生成能力，非常适用于轻量级助手及本地化 AI 应用的开发与部署。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#2 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-25/02-unsloth-inkling-2-mini-gguf.png\" alt=\"unsloth/Inkling-2-Mini-GGUF\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">unsloth/Inkling-2-Mini-GGUF</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Inkling 2 Mini GGUF 版本通过 Unsloth 框架进行了量化优化。该版本适配 GGUF 格式，配合 Unsloth 桌面 GUI 工具，能够显著提升模型的推理运行速度。此举旨在降低硬件门槛，方便用户在个人电脑或本地设备上高效运行该模型，特别适合需要兼顾响应速度与低功耗的终端部署场景。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#3 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-25/03-inworld-voice-isolator.png\" alt=\"inworld/voice-isolator\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">inworld/voice-isolator</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Inworld Voice Isolator 是一款专门用于语音信号处理的模型。该模型的核心功能是从混合音频中提取并分离特定语音，有效去除背景噪声。其定位在于优化语音识别前处理及虚拟互动体验，广泛应用于游戏内语音通信、虚拟人交互系统及音频清洗领域，为提升交互质量提供坚实基础。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#4 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-25/04-atomicchat-inkling-2-mini-uncensored-gguf.png\" alt=\"AtomicChat/Inkling-2-Mini-Uncensored-GGUF\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">AtomicChat/Inkling-2-Mini-Uncensored-GGUF</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Inkling 2 Mini Uncensored 是 Inkling 2 Mini 的去约束版本，移除了预训练过程中的部分防御性限制。该模型以 GGUF 格式发布，便于通过 Atomic Chat 等本地工具离线部署。其定位是提供更加开放的生成体验，适用于对内容生成自由度有特定需求、追求模型响应不受算法审核机制干扰的研究与实验场景。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#5 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-25/05-sulphurai-sulphur-3.png\" alt=\"SulphurAI/Sulphur-3\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">SulphurAI/Sulphur-3</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Sulphur 3 是一款多功能的模型变体，提供了包含基础模型、原生架构、LoRA 及纠错器在内的多种版本选择。该模型配套支持 ComfyUI 节点及工作流，赋予用户极高的定制化空间。其设计旨在满足图像或特定任务生成的差异化需求，特别适合追求精细化控制流程的开发者和内容创作者，可灵活调整模型输出的特性。</p></section></section></section><section style=\"margin:0;padding:0;width:100%;\"><img src=\"https://mmbiz.qpic.cn/mmbiz_gif/qHfXxy1pes1eXWicJWxHTLGxL323Gh029A2JkOLQP3EibEUYlkLeB2vgvuhnUoyqoPg1etjxySFodeOgR45dHqS2s2kZ8KyjA65MCPMPbBBGo/0?wx_fmt=gif\" alt=\"底部引导\" style=\"display:block;width:100%;height:auto;border:0;\" /></section></section>",
+  "generation": {
+    "ai_enabled": true,
+    "ai_success": true,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite-preview",
+    "error": "",
+    "fallback_used": false,
+    "model_count": 5,
+    "generated_at": "2026-11-25T04:48:04.986155"
+  },
+  "source_top_urls": [
+    "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+    "https://huggingface.co/inworld/voice-isolator",
+    "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "https://huggingface.co/SulphurAI/Sulphur-3"
+  ],
+  "new_urls": [
+    "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+    "https://huggingface.co/inworld/voice-isolator",
+    "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "https://huggingface.co/SulphurAI/Sulphur-3"
+  ],
+  "models": [
+    {
+      "id": "hf-2026-11-25-01",
+      "rank": 1,
+      "name": "thinkingmachines/Inkling-2-Mini",
+      "description": "Thinking Machines 推出的 Inkling 2 Mini 是一款轻量化的大语言模型。该模型旨在平衡性能与资源占用，适合部署在算力受限的环境中。其主要定位于通用文本处理任务，通过高效的参数设计，为用户提供快速、稳定的自然语言理解与生成能力，非常适用于轻量级助手及本地化 AI 应用的开发与部署。",
+      "source_description": "<img src=\"https://cdn-uploads.huggingface.co/production/uploads/630e8f0bf6f6d700f50ebd2e/AvmDwmrWRMnKjOWvmLieg.png\" style=\"display: block;margin-left: auto;margin-right: auto;width: 30%;\">",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-11-25/01-thinkingmachines-inkling-2-mini.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-25/01-thinkingmachines-inkling-2-mini.png"
+    },
+    {
+      "id": "hf-2026-11-25-02",
+      "rank": 2,
+      "name": "unsloth/Inkling-2-Mini-GGUF",
+      "description": "Inkling 2 Mini GGUF 版本通过 Unsloth 框架进行了量化优化。该版本适配 GGUF 格式，配合 Unsloth 桌面 GUI 工具，能够显著提升模型的推理运行速度。此举旨在降低硬件门槛，方便用户在个人电脑或本地设备上高效运行该模型，特别适合需要兼顾响应速度与低功耗的终端部署场景。",
+      "source_description": "Run Inkling 2 Mini up to 1.9x faster with our open-source Unsloth Desktop GUI. Read our How to Run Inkling-2-Mini Guide",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-11-25/02-unsloth-inkling-2-mini-gguf.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-25/02-unsloth-inkling-2-mini-gguf.png"
+    },
+    {
+      "id": "hf-2026-11-25-03",
+      "rank": 3,
+      "name": "inworld/voice-isolator",
+      "description": "Inworld Voice Isolator 是一款专门用于语音信号处理的模型。该模型的核心功能是从混合音频中提取并分离特定语音，有效去除背景噪声。其定位在于优化语音识别前处理及虚拟互动体验，广泛应用于游戏内语音通信、虚拟人交互系统及音频清洗领域，为提升交互质量提供坚实基础。",
+      "source_description": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://huggingface.co/inworld/voice-isolator/resolve/main/docs/assets/inworld-logo-white.svg\"> <img src=\"https://huggingface.co/inworld/voice-isolator/resolve/main/docs/assets/inworld-logo-black.svg\" alt=\"Inworld\" width=\"220\"> </picture> </p>",
+      "url": "https://huggingface.co/inworld/voice-isolator",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-11-25/03-inworld-voice-isolator.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-25/03-inworld-voice-isolator.png"
+    },
+    {
+      "id": "hf-2026-11-25-04",
+      "rank": 4,
+      "name": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "description": "Inkling 2 Mini Uncensored 是 Inkling 2 Mini 的去约束版本，移除了预训练过程中的部分防御性限制。该模型以 GGUF 格式发布，便于通过 Atomic Chat 等本地工具离线部署。其定位是提供更加开放的生成体验，适用于对内容生成自由度有特定需求、追求模型响应不受算法审核机制干扰的研究与实验场景。",
+      "source_description": "<div style=\"display: flex; gap: 8px; align-items: center; margin-top: 10px; margin-bottom: 10px;\"> <a href=\"https://atomic.chat/?utm source=huggingface&utm medium=referral&utm campaign=hf inkling 2 mini uncensored&utm content=btn atomic\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn atomic.png\" width=\"162\" alt=\"Atomic Chat\"></a> <a href=\"https://discord.gg/8wGSsvmg4V\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn discord.png\" width=\"119\" alt=\"Discord\"></a> <a href=\"https://github.com/AtomicBot-ai/Atomic-Chat\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn github.png\" width=\"115\" alt=\"GitHub\"></a> <a href=\"https://x.com/atomic chat hq\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn x.png\" width=\"108\" alt=\"X\"></a> </div> <ul style=\"margin: 0 0 12px 0;\"> <li>Learn how to run Inkling 2 Mini Uncensored locally - read <a href=\"https://atomic.chat/blog/guides/how-to-run-inkling-2-mini-uncensored-locally?utm source=huggingface&utm medium=referral&utm campaign=hf inkling 2 mini uncensored&utm content=bullet guide\">our guide</a>.</li> <li>Built by the team behind <a href=\"https://atomic.chat/?utm source=huggingface&utm medium=referral&utm campaign=hf inkling 2 mini uncensored&utm content=bullet app\">Atomic Chat</a>, the app that runs open-weight models locally and offline.</li> </ul> <hr style=\"margin: 0 0 16px 0;\">",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-11-25/04-atomicchat-inkling-2-mini-uncensored-gguf.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-25/04-atomicchat-inkling-2-mini-uncensored-gguf.png"
+    },
+    {
+      "id": "hf-2026-11-25-05",
+      "rank": 5,
+      "name": "SulphurAI/Sulphur-3",
+      "description": "Sulphur 3 是一款多功能的模型变体，提供了包含基础模型、原生架构、LoRA 及纠错器在内的多种版本选择。该模型配套支持 ComfyUI 节点及工作流，赋予用户极高的定制化空间。其设计旨在满足图像或特定任务生成的差异化需求，特别适合追求精细化控制流程的开发者和内容创作者，可灵活调整模型输出的特性。",
+      "source_description": "| File | What it is | |---|---| | s3.safetensors | Please use this one | | s3 raw.safetensors | Sulphur 3 without the RL lora | | s3 ref2va.safetensors | Ref2VA variant, not trained | | s3 raw lora.safetensors | s3 raw as a LoRA. | | s3 corrector.safetensors | Optional corrector, see above. | | S3 ComfyUI.zip | ComfyUI nodes and workflow for the corrector. |",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-11-25/05-sulphurai-sulphur-3.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-11-25/05-sulphurai-sulphur-3.png"
+    }
+  ]
+}
