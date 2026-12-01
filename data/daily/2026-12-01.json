@@ -1,0 +1,121 @@
+{
+  "recordDate": "2026-12-01",
+  "source": "https://huggingface.co/models?sort=trending",
+  "limit": 5,
+  "models": [
+    {
+      "rank": 1,
+      "recordDate": "2026-12-01",
+      "modelCard": "assets/huggingface_model_cards/2026-12-01/01-thinkingmachines-inkling-2-mini.png",
+      "modelName": "thinkingmachines/Inkling-2-Mini",
+      "modelDescription": "Inkling-2-Mini 是由 Thinking Machines 开发的轻量级语言模型，旨在提供高效的文本处理与推理能力。该模型定位为小型高效模型，适用于资源受限的环境，能够快速执行各类自然语言处理任务，特别适合在本地设备上进行部署，为开发者提供基础的文本交互和分析支持。",
+      "sourceDescription": "<img src=\"https://cdn-uploads.huggingface.co/production/uploads/630e8f0bf6f6d700f50ebd2e/AvmDwmrWRMnKjOWvmLieg.png\" style=\"display: block;margin-left: auto;margin-right: auto;width: 30%;\">",
+      "modelUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "cardSummary": "",
+      "author": "thinkingmachines",
+      "downloads": 241735,
+      "likes": 7013,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-11-30T22:50:10.000Z",
+      "numParameters": 26388646440,
+      "availableInferenceProviders": [
+        {
+          "provider": "deepinfra",
+          "modelStatus": "live",
+          "providerId": "thinkingmachines/inkling-2-mini",
+          "task": "conversational",
+          "features": {
+            "toolCalling": false
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 93,
+          "pricingOutput": 0.3
+        },
+        {
+          "provider": "primeintellect",
+          "modelStatus": "live",
+          "providerId": "thinkingmachines/inkling-2-mini",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": true,
+          "isFastestThroughput": true,
+          "isModelAuthor": false,
+          "tokensPerSecond": 99,
+          "pricingOutput": 0.24
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "recordDate": "2026-12-01",
+      "modelCard": "assets/huggingface_model_cards/2026-12-01/02-prism-ml-ternary-bonsai-2-5-27b-gguf.png",
+      "modelName": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "modelDescription": "Ternary-Bonsai-2.5-27B-GGUF 是一款基于三元量化技术构建的大规模语言模型，参数量达 270 亿。该模型通过 GGUF 格式优化，显著降低了内存占用并提高了在消费级硬件上的推理速度。它在保持高性能的同时，优化了模型权重以适应多样化的本地运行环境，适合需要高性能推理的复杂任务。",
+      "sourceDescription": "<p align=\"center\"> <img src=\"./assets/bonsai-logo.svg\" width=\"280\" alt=\"Bonsai\"> </p>",
+      "modelUrl": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "cardSummary": "",
+      "author": "prism-ml",
+      "downloads": 659285,
+      "likes": 1037,
+      "pipelineTag": "text-generation",
+      "lastModified": "2026-11-24T21:12:50.000Z",
+      "numParameters": 26895998464,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 3,
+      "recordDate": "2026-12-01",
+      "modelCard": "assets/huggingface_model_cards/2026-12-01/03-sulphurai-sulphur-3.png",
+      "modelName": "SulphurAI/Sulphur-3",
+      "modelDescription": "Sulphur-3 是一款专注于视觉或生成任务的深度学习模型，提供了包括基础权重、raw 原型、Ref2VA 变体及 LoRA 微调版本在内的多种文件选择。该模型支持与 ComfyUI 配合使用，并提供可选的校正器，能够灵活满足用户在图像生成或处理流程中的精细化需求。",
+      "sourceDescription": "| File | What it is | |---|---| | s3.safetensors | Please use this one | | s3 raw.safetensors | Sulphur 3 without the RL lora | | s3 ref2va.safetensors | Ref2VA variant, not trained | | s3 raw lora.safetensors | s3 raw as a LoRA. | | s3 corrector.safetensors | Optional corrector, see above. | | S3 ComfyUI.zip | ComfyUI nodes and workflow for the corrector. |",
+      "modelUrl": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "cardSummary": "",
+      "author": "SulphurAI",
+      "downloads": 966925,
+      "likes": 1593,
+      "pipelineTag": "",
+      "lastModified": "2026-11-21T09:16:45.000Z",
+      "numParameters": null,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 4,
+      "recordDate": "2026-12-01",
+      "modelCard": "assets/huggingface_model_cards/2026-12-01/04-unsloth-inkling-2-mini-gguf.png",
+      "modelName": "unsloth/Inkling-2-Mini-GGUF",
+      "modelDescription": "Inkling-2-Mini-GGUF 是针对 Inkling-2-Mini 模型的 GGUF 格式优化版本，专门适配 Unsloth Desktop GUI 使用。该版本通过优化底层推理逻辑，使模型运行速度最高提升至 1.9 倍，极大降低了推理延迟，非常适合寻求高性能本地化 AI 体验的开发者及个人用户使用。",
+      "sourceDescription": "Run Inkling 2 Mini up to 1.9x faster with our open-source Unsloth Desktop GUI. Read our How to Run Inkling-2-Mini Guide",
+      "modelUrl": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "cardSummary": "",
+      "author": "unsloth",
+      "downloads": 4246128,
+      "likes": 1832,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-11-23T16:29:50.000Z",
+      "numParameters": 26070390272,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 5,
+      "recordDate": "2026-12-01",
+      "modelCard": "assets/huggingface_model_cards/2026-12-01/05-kandinskylab-kandinsky-imagesr-2-0.png",
+      "modelName": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "modelDescription": "Kandinsky-ImageSR-2.0 是由 Kandinsky Lab 开发的高性能图像超分辨率模型。该模型专注于提升图片的视觉细节与清晰度，能够将低分辨率图像通过智能插值与生成技术重建为高品质影像。它广泛应用于图像修复、数字艺术创作及提升老旧照片的显示效果，具备极佳的图像处理能力。",
+      "sourceDescription": "<div align=\"center\"> <video controls width=\"100%\" poster=\"https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0/resolve/main/assets/promo poster.png\" src=\"https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0/resolve/main/assets/promo.mp4\"></video> </div>",
+      "modelUrl": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "cardSummary": "",
+      "author": "kandinskylab",
+      "downloads": 2958,
+      "likes": 541,
+      "pipelineTag": "image-to-image",
+      "lastModified": "2026-12-01T07:14:22.000Z",
+      "numParameters": 3958950976,
+      "availableInferenceProviders": []
+    }
+  ]
+}
