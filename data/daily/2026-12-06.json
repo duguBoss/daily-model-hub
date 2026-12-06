@@ -1,20 +1,20 @@
 {
-  "recordDate": "2026-12-05",
+  "recordDate": "2026-12-06",
   "source": "https://huggingface.co/models?sort=trending",
   "limit": 5,
   "models": [
     {
       "rank": 1,
-      "recordDate": "2026-12-05",
-      "modelCard": "assets/huggingface_model_cards/2026-12-05/01-qwen-qwen4-35b-a3b.png",
+      "recordDate": "2026-12-06",
+      "modelCard": "assets/huggingface_model_cards/2026-12-06/01-qwen-qwen4-35b-a3b.png",
       "modelName": "Qwen/Qwen4-35B-A3B",
-      "modelDescription": "Qwen4-35B-A3B 是通义千问系列的后训练模型，以 Hugging Face Transformers 格式提供。该模型具有特定的架构设计，旨在兼容多种主流推理框架，如 vLLM 和 SGLang，适合需要高性能部署与灵活集成的开发者进行各类自然语言处理任务的开发与应用。",
+      "modelDescription": "Qwen4-35B-A3B 是通义千问系列的大语言模型，提供经过后训练的模型权重与配置文件。该模型在结构上兼容 Hugging Face Transformers、vLLM、SGLang 及 TokenSpeed 等主流推理框架，适用于需要高性能大模型部署的研究与生产环境。",
       "sourceDescription": "[!Note] This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc.",
       "modelUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "cardSummary": "",
       "author": "Qwen",
-      "downloads": 33535,
-      "likes": 4378,
+      "downloads": 63617,
+      "likes": 5255,
       "pipelineTag": "image-text-to-text",
       "lastModified": "2026-12-04T04:11:15.000Z",
       "numParameters": 56823261843,
@@ -28,10 +28,10 @@
             "toolCalling": true
           },
           "isCheapestPricingOutput": true,
-          "isFastestThroughput": false,
+          "isFastestThroughput": true,
           "isModelAuthor": false,
-          "tokensPerSecond": 98,
-          "pricingOutput": 0.36
+          "tokensPerSecond": 229,
+          "pricingOutput": 0.324
         },
         {
           "provider": "primeintellect",
@@ -42,25 +42,25 @@
             "toolCalling": true
           },
           "isCheapestPricingOutput": false,
-          "isFastestThroughput": true,
+          "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 171,
+          "tokensPerSecond": 164,
           "pricingOutput": 0.36
         }
       ]
     },
     {
       "rank": 2,
-      "recordDate": "2026-12-05",
-      "modelCard": "assets/huggingface_model_cards/2026-12-05/02-amazon-fmr-ergo.png",
+      "recordDate": "2026-12-06",
+      "modelCard": "assets/huggingface_model_cards/2026-12-06/02-amazon-fmr-ergo.png",
       "modelName": "Amazon-FMR/Ergo",
-      "modelDescription": "Amazon-FMR/Ergo 是亚马逊推出的高性能大语言模型，支持 MXFP4、MXFP8 及 BF16 多种精度版本。该模型已集成于 Amazon Bedrock 平台，专为资源优化与计算效率设计，适用于对推理延迟和硬件效率有严格要求的企业级生成式 AI 应用场景。",
+      "modelDescription": "Amazon Ergo 是亚马逊推出的模型，支持 MXFP4、MXFP8 及 BF16 多种精度版本。该模型已集成至 Amazon Bedrock，旨在提供高效率的推理表现。开发者可通过 AWS 平台或 Hugging Face 下载模型，适用于企业级云端部署与计算任务。",
       "sourceDescription": "<p align=\"center\"> <a href=\"https://www.aboutamazon.com/amazon-ergo\">Launch Blog</a> | <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html\">Try on Amazon Bedrock</a> | <a href=\"https://huggingface.co/Amazon-FMR/Ergo\">MXFP4</a> | <a href=\"https://huggingface.co/Amazon-FMR/Ergo-mxfp8\">MXFP8</a> | <a href=\"https://huggingface.co/Amazon-FMR/Ergo-bf16\">BF16</a> | <a href=\"https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md\">License</a> </p>",
       "modelUrl": "https://huggingface.co/Amazon-FMR/Ergo",
       "cardSummary": "",
       "author": "Amazon-FMR",
-      "downloads": 17772,
-      "likes": 2252,
+      "downloads": 20274,
+      "likes": 2386,
       "pipelineTag": "text-generation",
       "lastModified": "2026-12-04T03:30:35.000Z",
       "numParameters": 1105550933760,
@@ -74,9 +74,9 @@
             "toolCalling": true
           },
           "isCheapestPricingOutput": true,
-          "isFastestThroughput": false,
+          "isFastestThroughput": true,
           "isModelAuthor": false,
-          "tokensPerSecond": 116,
+          "tokensPerSecond": 216,
           "pricingOutput": 3
         },
         {
@@ -90,7 +90,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 50,
+          "tokensPerSecond": 110,
           "pricingOutput": 3
         },
         {
@@ -102,59 +102,59 @@
             "toolCalling": true
           },
           "isCheapestPricingOutput": false,
-          "isFastestThroughput": true,
+          "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 124,
+          "tokensPerSecond": 146,
           "pricingOutput": 3
         }
       ]
     },
     {
       "rank": 3,
-      "recordDate": "2026-12-05",
-      "modelCard": "assets/huggingface_model_cards/2026-12-05/03-baidu-unlimited-svg.png",
-      "modelName": "baidu/Unlimited-SVG",
-      "modelDescription": "Unlimited-SVG 是百度开发的模型，主要专注于 SVG 矢量图形的生成与处理任务。该模型通过创新的技术架构，能够高效实现复杂图形的矢量化描述与生成，适用于自动化的 UI 设计、数据可视化及需要高度可缩放图形支持的各类图像生成任务。",
-      "sourceDescription": "<div align=\"center\"> <a href=\"https://github.com/baidu/Unlimited-SVG\"> <img alt=\"GitHub\" src=\"https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white\" /> </a> <a href=\"https://huggingface.co/baidu/Unlimited-SVG\"> <img alt=\"Hugging Face\" src=\"https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-ffc107?color=ffc107&logoColor=white\" /> </a> <a href=\"https://modelscope.cn/models/baidu/Unlimited-SVG\"> <img src=\"https://img.shields.io/badge/ModelScope-Model-624aff?logo=modelscope\" /> </a> <a href=\"https://Unlimited-SVG.github.io\" target=\" blank\"> <img alt=\"Blog\" src=\"https://img.shields.io/badge/Blog-Unlimited--SVG-5B5BD6?logo=gitbook&logoColor=white\" /> </a> <a href=\"https://x.com/Baidu Inc\" target=\" blank\"> <img alt=\"Twitter Follow\" src=\"https://img.shields.io/badge/Twitter-Baidu Inc.-white?logo=x&logoColor=white\" /> </a> </div>",
-      "modelUrl": "https://huggingface.co/baidu/Unlimited-SVG",
-      "cardSummary": "",
-      "author": "baidu",
-      "downloads": 23118,
-      "likes": 1823,
-      "pipelineTag": "image-text-to-text",
-      "lastModified": "2026-12-01T10:09:52.000Z",
-      "numParameters": 3336106240,
-      "availableInferenceProviders": []
-    },
-    {
-      "rank": 4,
-      "recordDate": "2026-12-05",
-      "modelCard": "assets/huggingface_model_cards/2026-12-05/04-unsloth-qwen4-35b-a3b-gguf.png",
+      "recordDate": "2026-12-06",
+      "modelCard": "assets/huggingface_model_cards/2026-12-06/03-unsloth-qwen4-35b-a3b-gguf.png",
       "modelName": "unsloth/Qwen4-35B-A3B-GGUF",
-      "modelDescription": "Qwen4-35B-A3B-GGUF 是由 Unsloth 提供的量化版本，通过 Engram 技术将数据卸载至 SSD 以显著降低内存占用，支持在低内存环境下运行。该版本集成了 MTP 推理加速，适配 Unsloth Desktop 或 llama.cpp，适合个人开发者在消费级硬件上高效部署高性能语言模型。",
+      "modelDescription": "该版本为 Qwen4-35B-A3B 的 GGUF 量化版，通过 Unsloth 技术支持动态推断，利用 SSD 卸载技术显著降低内存与显存占用。它集成 MTP 推测解码以提升推理速度，特别适合在本地设备上通过 llama.cpp 或 Unsloth Desktop 进行轻量化运行。",
       "sourceDescription": "Read our How to Run Qwen4-35B-A3B Guide! <div> <p style=\"margin: 0 0 0px 0; margin-top: 0px;\"> <em><a href=\"https://unsloth.ai/docs/basics/dynamic-3.0-ggufs\">Unsloth Dynamic v3.1 GGUFs</a> achieve superior accuracy for local inference.</em> </p> <div style=\"display: flex; gap: 5px; align-items: center; margin-bottom: 0px;\"> <a href=\"https://github.com/unslothai/unsloth/\"> <img src=\"https://github.com/unslothai/unsloth/raw/main/images/unsloth%20new%20logo.png\" width=\"133\"> </a> <a href=\"https://discord.gg/unsloth\"> <img src=\"https://github.com/unslothai/unsloth/raw/main/images/Discord%20button.png\" width=\"173\"> </a> <a href=\"https://unsloth.ai/docs/models/qwen4\"> <img src=\"https://raw.githubusercontent.com/unslothai/unsloth/refs/heads/main/images/documentation%20green%20button.png\" width=\"143\"> </a> </div> <ul style=\"margin: 0;\"> <li>Qwen4’s Engram offloads to SSD, reducing RAM/VRAM use. <a href=\"https://github.com/unslothai/unsloth/\">Unsloth Desktop</a> automates this, enabling 3-bit GGUF run on 18GB RAM. You can swap n-grams. <a href=\"https://unsloth.ai/docs/models/qwen4#mix-n-match-the-engram\">Engram Guide</a></li> <li>MTP (optional) is built into every quant for faster inference. <a href=\"https://unsloth.ai/docs/models/qwen4#mtp-speculative-decoding\">Read MTP Guide</a></li> <li>To run, use <a href=\"https://unsloth.ai/docs/desktop\">Unsloth Desktop</a> app or llama.cpp. See Qwen4-35B-A3B running in Unsloth Desktop:</li> </ul> </div>",
       "modelUrl": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "cardSummary": "",
       "author": "unsloth",
-      "downloads": 3578373,
-      "likes": 1468,
+      "downloads": 7423061,
+      "likes": 1850,
       "pipelineTag": "image-text-to-text",
       "lastModified": "2026-12-04T05:25:36.000Z",
       "numParameters": 56376690560,
       "availableInferenceProviders": []
     },
     {
+      "rank": 4,
+      "recordDate": "2026-12-06",
+      "modelCard": "assets/huggingface_model_cards/2026-12-06/04-baidu-unlimited-svg.png",
+      "modelName": "baidu/Unlimited-SVG",
+      "modelDescription": "Unlimited-SVG 是百度推出的专用模型，专注于 SVG 图像的生成与处理任务。该模型支持在 GitHub、Hugging Face 和 ModelScope 等平台获取，旨在通过机器学习技术优化矢量图形的自动化生成与创作流程，适用于图形设计及相关自动化开发场景。",
+      "sourceDescription": "<div align=\"center\"> <a href=\"https://github.com/baidu/Unlimited-SVG\"> <img alt=\"GitHub\" src=\"https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white\" /> </a> <a href=\"https://huggingface.co/baidu/Unlimited-SVG\"> <img alt=\"Hugging Face\" src=\"https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-ffc107?color=ffc107&logoColor=white\" /> </a> <a href=\"https://modelscope.cn/models/baidu/Unlimited-SVG\"> <img src=\"https://img.shields.io/badge/ModelScope-Model-624aff?logo=modelscope\" /> </a> <a href=\"https://Unlimited-SVG.github.io\" target=\" blank\"> <img alt=\"Blog\" src=\"https://img.shields.io/badge/Blog-Unlimited--SVG-5B5BD6?logo=gitbook&logoColor=white\" /> </a> <a href=\"https://x.com/Baidu Inc\" target=\" blank\"> <img alt=\"Twitter Follow\" src=\"https://img.shields.io/badge/Twitter-Baidu Inc.-white?logo=x&logoColor=white\" /> </a> </div>",
+      "modelUrl": "https://huggingface.co/baidu/Unlimited-SVG",
+      "cardSummary": "",
+      "author": "baidu",
+      "downloads": 24016,
+      "likes": 1949,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-01T10:09:52.000Z",
+      "numParameters": 3336106240,
+      "availableInferenceProviders": []
+    },
+    {
       "rank": 5,
-      "recordDate": "2026-12-05",
-      "modelCard": "assets/huggingface_model_cards/2026-12-05/05-thinkingmachines-inkling-2-mini.png",
+      "recordDate": "2026-12-06",
+      "modelCard": "assets/huggingface_model_cards/2026-12-06/05-thinkingmachines-inkling-2-mini.png",
       "modelName": "thinkingmachines/Inkling-2-Mini",
-      "modelDescription": "Inkling-2-Mini 是由 Thinking Machines 开发的一款轻量级模型。该模型定位偏向于小型化与高效能，旨在低资源环境下提供稳定的模型推理能力，适合嵌入式系统或对延迟与计算成本敏感的轻量化 AI 任务与垂直场景的应用开发。",
+      "modelDescription": "Inkling-2-Mini 是由 Thinking Machines 开发的一款小型语言模型。该模型定位轻量化，旨在提供高效的文本理解与处理能力。作为 Mini 系列，它主要针对资源受限的部署环境进行了优化，适用于需要快速响应且计算资源有限的实际应用场景。",
       "sourceDescription": "<img src=\"https://cdn-uploads.huggingface.co/production/uploads/630e8f0bf6f6d700f50ebd2e/AvmDwmrWRMnKjOWvmLieg.png\" style=\"display: block;margin-left: auto;margin-right: auto;width: 30%;\">",
       "modelUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "cardSummary": "",
       "author": "thinkingmachines",
-      "downloads": 326255,
-      "likes": 3973,
+      "downloads": 335645,
+      "likes": 4012,
       "pipelineTag": "image-text-to-text",
       "lastModified": "2026-11-30T22:50:10.000Z",
       "numParameters": 26388646440,
@@ -170,7 +170,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": true,
           "isModelAuthor": false,
-          "tokensPerSecond": 257,
+          "tokensPerSecond": 221,
           "pricingOutput": 0.3
         },
         {
@@ -184,7 +184,7 @@
           "isCheapestPricingOutput": true,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 128,
+          "tokensPerSecond": 73,
           "pricingOutput": 0.24
         }
       ]
