@@ -1,0 +1,164 @@
+{
+  "recordDate": "2026-12-08",
+  "source": "https://huggingface.co/models?sort=trending",
+  "limit": 5,
+  "models": [
+    {
+      "rank": 1,
+      "recordDate": "2026-12-08",
+      "modelCard": "assets/huggingface_model_cards/2026-12-08/01-qwen-qwen4-35b-a3b.png",
+      "modelName": "Qwen/Qwen4-35B-A3B",
+      "modelDescription": "Qwen4-35B-A3B 是由 Qwen 团队推出的经过后训练的大模型，提供标准的 Hugging Face 权重格式。该模型支持多令牌预测（MTP）模块以加速推理，并兼容 vLLM、SGLang 等主流推理框架，适用于需要高性能生成和高效部署的各类自然语言处理应用场景。",
+      "sourceDescription": "[!Note] This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. Update (2026/12/07): The Multi-Token Prediction (MTP) module has been updated to improve generation speed; the main model weights remain unchanged, so output quality should be unaffected.",
+      "modelUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "cardSummary": "",
+      "author": "Qwen",
+      "downloads": 133411,
+      "likes": 6599,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-08T06:25:25.000Z",
+      "numParameters": 56823261843,
+      "availableInferenceProviders": [
+        {
+          "provider": "featherless-ai",
+          "modelStatus": "live",
+          "providerId": "qwen/qwen4-35b-a3b",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": true,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 95,
+          "pricingOutput": 0.36
+        },
+        {
+          "provider": "primeintellect",
+          "modelStatus": "live",
+          "providerId": "qwen/qwen4-35b-a3b",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": true,
+          "isModelAuthor": false,
+          "tokensPerSecond": 148,
+          "pricingOutput": 0.36
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "recordDate": "2026-12-08",
+      "modelCard": "assets/huggingface_model_cards/2026-12-08/02-unsloth-qwen4-35b-a3b-gguf.png",
+      "modelName": "unsloth/Qwen4-35B-A3B-GGUF",
+      "modelDescription": "该模型提供了针对本地推理优化的 GGUF 版本，由 Unsloth 支持。其核心优势在于引入 Engram 技术，通过 SSD 卸载减轻内存占用，使得大模型能在资源受限的本地环境运行。模型集成 MTP 模块，支持通过 Unsloth Desktop 或 llama.cpp 进行高效推理。",
+      "sourceDescription": "Read our How to Run Qwen4-35B-A3B Guide! <div> <p style=\"margin: 0 0 0px 0; margin-top: 0px;\"> <em><a href=\"https://unsloth.ai/docs/basics/dynamic-3.0-ggufs\">Unsloth Dynamic v3.1 GGUFs</a> achieve superior accuracy for local inference.</em> </p> <div style=\"display: flex; gap: 5px; align-items: center; margin-bottom: 0px;\"> <a href=\"https://github.com/unslothai/unsloth/\"> <img src=\"https://github.com/unslothai/unsloth/raw/main/images/unsloth%20new%20logo.png\" width=\"133\"> </a> <a href=\"https://discord.gg/unsloth\"> <img src=\"https://github.com/unslothai/unsloth/raw/main/images/Discord%20button.png\" width=\"173\"> </a> <a href=\"https://unsloth.ai/docs/models/qwen4\"> <img src=\"https://raw.githubusercontent.com/unslothai/unsloth/refs/heads/main/images/documentation%20green%20button.png\" width=\"143\"> </a> </div> <ul style=\"margin: 0;\"> <li>Qwen4’s Engram offloads to SSD, reducing RAM/VRAM use. <a href=\"https://github.com/unslothai/unsloth/\">Unsloth Desktop</a> automates this, enabling 3-bit GGUF run on 18GB RAM. You can swap n-grams. <a href=\"https://unsloth.ai/docs/models/qwen4#mix-n-match-the-engram\">Engram Guide</a></li> <li>MTP (optional) is built into every quant for faster inference. <a href=\"https://unsloth.ai/docs/models/qwen4#mtp-speculative-decoding\">Read MTP Guide</a></li> <li>To run, use <a href=\"https://unsloth.ai/docs/desktop\">Unsloth Desktop</a> app or llama.cpp. See Qwen4-35B-A3B running in Unsloth Desktop:</li> </ul> </div>",
+      "modelUrl": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "cardSummary": "",
+      "author": "unsloth",
+      "downloads": 14430809,
+      "likes": 2534,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-07T21:12:51.000Z",
+      "numParameters": 56376690560,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 3,
+      "recordDate": "2026-12-08",
+      "modelCard": "assets/huggingface_model_cards/2026-12-08/03-amazon-fmr-ergo.png",
+      "modelName": "Amazon-FMR/Ergo",
+      "modelDescription": "Amazon Ergo 是亚马逊推出的一款大模型，可在 Amazon Bedrock 上使用。该模型提供 MXFP4、MXFP8 和 BF16 等多种精度版本，旨在通过多样化的量化支持，为企业和开发者提供兼顾计算效率与生成性能的选择，适用于多种云端业务场景。",
+      "sourceDescription": "<p align=\"center\"> <a href=\"https://www.aboutamazon.com/amazon-ergo\">Launch Blog</a> | <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html\">Try on Amazon Bedrock</a> | <a href=\"https://huggingface.co/Amazon-FMR/Ergo\">MXFP4</a> | <a href=\"https://huggingface.co/Amazon-FMR/Ergo-mxfp8\">MXFP8</a> | <a href=\"https://huggingface.co/Amazon-FMR/Ergo-bf16\">BF16</a> | <a href=\"https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md\">License</a> </p>",
+      "modelUrl": "https://huggingface.co/Amazon-FMR/Ergo",
+      "cardSummary": "",
+      "author": "Amazon-FMR",
+      "downloads": 27306,
+      "likes": 2686,
+      "pipelineTag": "text-generation",
+      "lastModified": "2026-12-04T03:30:35.000Z",
+      "numParameters": 1105550933760,
+      "availableInferenceProviders": [
+        {
+          "provider": "amazon-bedrock",
+          "modelStatus": "live",
+          "providerId": "amazon/ergo-1.0",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": true,
+          "isFastestThroughput": true,
+          "isModelAuthor": false,
+          "tokensPerSecond": 148,
+          "pricingOutput": 3
+        },
+        {
+          "provider": "featherless-ai",
+          "modelStatus": "live",
+          "providerId": "amazon/ergo-1.0",
+          "task": "conversational",
+          "features": {
+            "toolCalling": false
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 88.5,
+          "pricingOutput": 3
+        },
+        {
+          "provider": "reka",
+          "modelStatus": "live",
+          "providerId": "amazon/ergo-1.0",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 60,
+          "pricingOutput": 3
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "recordDate": "2026-12-08",
+      "modelCard": "assets/huggingface_model_cards/2026-12-08/04-baidu-unlimited-svg.png",
+      "modelName": "baidu/Unlimited-SVG",
+      "modelDescription": "Unlimited-SVG 是百度开发的一款专注于 SVG 生成的模型。该模型支持通过特定技术生成高质量的矢量图形，旨在满足自动化设计、图标生成及网页素材处理等领域的需求。用户可以通过 GitHub、Hugging Face 或 ModelScope 获取并使用该模型。",
+      "sourceDescription": "<div align=\"center\"> <a href=\"https://github.com/baidu/Unlimited-SVG\"> <img alt=\"GitHub\" src=\"https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white\" /> </a> <a href=\"https://huggingface.co/baidu/Unlimited-SVG\"> <img alt=\"Hugging Face\" src=\"https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-ffc107?color=ffc107&logoColor=white\" /> </a> <a href=\"https://modelscope.cn/models/baidu/Unlimited-SVG\"> <img src=\"https://img.shields.io/badge/ModelScope-Model-624aff?logo=modelscope\" /> </a> <a href=\"https://Unlimited-SVG.github.io\" target=\" blank\"> <img alt=\"Blog\" src=\"https://img.shields.io/badge/Blog-Unlimited--SVG-5B5BD6?logo=gitbook&logoColor=white\" /> </a> <a href=\"https://x.com/Baidu Inc\" target=\" blank\"> <img alt=\"Twitter Follow\" src=\"https://img.shields.io/badge/Twitter-Baidu Inc.-white?logo=x&logoColor=white\" /> </a> </div>",
+      "modelUrl": "https://huggingface.co/baidu/Unlimited-SVG",
+      "cardSummary": "",
+      "author": "baidu",
+      "downloads": 28491,
+      "likes": 2752,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-01T10:09:52.000Z",
+      "numParameters": 3336106240,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 5,
+      "recordDate": "2026-12-08",
+      "modelCard": "assets/huggingface_model_cards/2026-12-08/05-atomicchat-qwen4-35b-a3b-uncensored-gguf.png",
+      "modelName": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "modelDescription": "这是 Qwen4-35B-A3B 模型的“去审查”版本，旨在移除模型对敏感问题的拒绝回复机制。该版本通过 GGUF 格式发布，支持在本地运行，并提供多种精度选择。它适用于需要高度自由对话、不受预设安全约束的特定开发与测试需求。",
+      "sourceDescription": "Read our guide: How to Run Qwen4-35B-A3B Uncensored Locally <div> <p style=\"margin: 0 0 0px 0; margin-top: 0px;\"> <em>Atomic Dynamic GGUFs of Qwen 4 35B with the refusals taken out, from 23 GB to 60 GB.</em> </p> <p><strong>Download Safetensors:</strong> <a href=\"https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main/bf16\">BF16</a> &middot; <a href=\"https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main/nvfp4\">NVFP4</a> &middot; <a href=\"https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main/fp8\">FP8</a></p> <div style=\"display: flex; gap: 8px; align-items: center; margin-top: 10px; margin-bottom: 10px;\"> <a href=\"https://atomic.chat/?utm source=huggingface&utm medium=referral&utm campaign=hf qwen4 35b a3b uncensored&utm content=btn atomic\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn atomic.png\" width=\"162\" alt=\"Atomic Chat\"></a> <a href=\"https://discord.gg/8wGSsvmg4V\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn discord.png\" width=\"119\" alt=\"Discord\"></a> <a href=\"https://github.com/AtomicBot-ai/Atomic-Chat\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn github.png\" width=\"115\" alt=\"GitHub\"></a> <a href=\"https://x.com/atomic chat hq\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn x.png\" width=\"108\" alt=\"X\"></a> </div> <ul style=\"margin: 0;\"> <li>In our test the original Qwen refused 19 of 20 harmful prompts. AD-IQ4 XS refused none of them and none of 20 safe ones. <a href=\"https://huggingface.co/datasets/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF-public-metrics\">Test results</a></li> <li><a href=\"https://atomic.chat/?utm source=huggingface&amp;utm medium=referral&amp;utm campaign=hf qwen4 35b a3b uncensored&amp;utm content=bullet app\">Atomic Chat</a> is the best way to run it locally. It also runs in llama.cpp.</li> <li>Or run Qwen4-35B-A3B Uncensored <a href=\"https://aimlapi.com/lp/qwen4-35b-a3b-uncensored?utm source=huggingface&amp;utm medium=referral&amp;utm campaign=hf qwen4 35b a3b uncensored&amp;utm content=bullet api\">via API</a>.</li> </ul> </div>",
+      "modelUrl": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cardSummary": "",
+      "author": "AtomicChat",
+      "downloads": 3389710,
+      "likes": 1496,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-07T23:45:47.000Z",
+      "numParameters": 26817024,
+      "availableInferenceProviders": []
+    }
+  ]
+}
