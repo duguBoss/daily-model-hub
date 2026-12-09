@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-09",
+  "title": "🔥Qwen4重磅发布是一个针对高能力再升级",
+  "covers": [
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-09/01-qwen-qwen4-35b-a3b.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-09/02-unsloth-qwen4-35b-a3b-gguf.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-09/03-amazon-fmr-ergo.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-09/04-atomicchat-qwen4-35b-a3b-uncensored-gguf.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-09/05-ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.png"
+  ],
+  "songs": [
+    {
+      "name": "Qwen4-35B-A3B",
+      "artist": "Qwen"
+    },
+    {
+      "name": "Qwen4-35B-A3B-GGUF",
+      "artist": "unsloth"
+    },
+    {
+      "name": "Ergo",
+      "artist": "Amazon-FMR"
+    },
+    {
+      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+      "artist": "AtomicChat"
+    },
+    {
+      "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "artist": "ISTA-DASLab"
+    }
+  ],
+  "weixin_html": "<section data-side-margin=\"0\" style=\"margin:0;padding:0;width:100%;box-sizing:border-box;background-color:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.75;color:#1f2937;overflow:hidden;\"><section style=\"margin:0;padding:0;width:100%;\"><img src=\"https://mmbiz.qpic.cn/mmbiz_gif/xm1dT1jCe8lIO3P2oFVtd1x040PKGCRPN033gUTrHQQz0Licdqug5X1QgUPQBRCicoTqdYMrpgk7etibXLkK9rwcg/0?wx_fmt=gif&amp;from=appmsg\" alt=\"关注提示\" style=\"display:block;width:100%;height:auto;border:0;\" /></section><section style=\"margin:0;padding:24px 0 8px;background:linear-gradient(180deg,#fff8f1 0%,#ffffff 100%);\"><section style=\"margin:0;padding:0 16px 20px;\"><p style=\"margin:0 0 10px;font-size:12px;line-height:1.4;color:#f97316;letter-spacing:0.08em;font-weight:700;text-transform:uppercase;\">Daily Model Hub</p><h1 style=\"margin:0;font-size:22px;line-height:1.4;color:#111827;font-weight:800;\">每日精选HuggingFace热门模型</h1><p style=\"margin:12px 0 0;font-size:13px;line-height:1.6;color:#6b7280;\">2026-12-09 · Hugging Face 热门模型速览</p></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#1 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-09/01-qwen-qwen4-35b-a3b.png\" alt=\"Qwen/Qwen4-35B-A3B\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">Qwen/Qwen4-35B-A3B</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Qwen4-35B-A3B 是一个针对高效推理优化的后训练模型。该版本提供标准的 Hugging Face 权重格式，兼容 vLLM、SGLang 等主流推理框架。通过多令牌预测（MTP）模块的更新，模型在保持高质量输出的同时，显著提升了生成速度，适用于各类高性能文本生成与辅助任务。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#2 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-09/02-unsloth-qwen4-35b-a3b-gguf.png\" alt=\"unsloth/Qwen4-35B-A3B-GGUF\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">unsloth/Qwen4-35B-A3B-GGUF</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">这是 Qwen4-35B-A3B 的 Unsloth 动态 GGUF 量化版本，专为本地高效推理设计。通过 Engram 技术支持将数据卸载至 SSD 以降低显存占用，并集成了 MTP 推理加速功能。用户可配合 Unsloth Desktop 或 llama.cpp 在消费级硬件上以较低内存门槛运行该模型。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#3 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-09/03-amazon-fmr-ergo.png\" alt=\"Amazon-FMR/Ergo\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">Amazon-FMR/Ergo</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Amazon-FMR 开发的 Ergo 模型，目前已集成至 Amazon Bedrock 平台供用户使用。该模型提供了 MXFP4、MXFP8 及 BF16 等多种量化与精度版本，旨在为企业级应用提供高效、稳定的部署选择。适用于需要依托云端基础设施进行大规模推理与生产环境集成的各类应用场景。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#4 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-09/04-atomicchat-qwen4-35b-a3b-uncensored-gguf.png\" alt=\"AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">该模型是 Qwen4-35B-A3B 的去限制（Uncensored）GGUF 量化版。通过移除模型内置的拒绝回答机制，该版本在处理特定指令时表现得更为开放。支持通过 Atomic Chat 或 llama.cpp 进行本地部署，或通过 API 调用，旨在满足用户对模型回复自主性有特定需求的场景。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#5 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-09/05-ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.png\" alt=\"ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">ISTA-DASLab 开发的 Qwen4-35B-A3B 模型版本，采用了 GSQ-RCO 动态非均匀量化技术。该研究方向致力于通过更优化的量化方案在本地 GGUF 推理中实现压缩与精度的平衡。适用于希望探索模型压缩技术、在受限资源下追求更佳模型运行效率的开发者及研究人员。</p></section></section></section><section style=\"margin:0;padding:0;width:100%;\"><img src=\"https://mmbiz.qpic.cn/mmbiz_gif/qHfXxy1pes1eXWicJWxHTLGxL323Gh029A2JkOLQP3EibEUYlkLeB2vgvuhnUoyqoPg1etjxySFodeOgR45dHqS2s2kZ8KyjA65MCPMPbBBGo/0?wx_fmt=gif\" alt=\"底部引导\" style=\"display:block;width:100%;height:auto;border:0;\" /></section></section>",
+  "generation": {
+    "ai_enabled": true,
+    "ai_success": true,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite-preview",
+    "error": "",
+    "fallback_used": false,
+    "model_count": 5,
+    "generated_at": "2026-12-09T06:36:15.449879"
+  },
+  "source_top_urls": [
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "https://huggingface.co/Amazon-FMR/Ergo",
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  ],
+  "new_urls": [
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "https://huggingface.co/Amazon-FMR/Ergo",
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  ],
+  "models": [
+    {
+      "id": "hf-2026-12-09-01",
+      "rank": 1,
+      "name": "Qwen/Qwen4-35B-A3B",
+      "description": "Qwen4-35B-A3B 是一个针对高效推理优化的后训练模型。该版本提供标准的 Hugging Face 权重格式，兼容 vLLM、SGLang 等主流推理框架。通过多令牌预测（MTP）模块的更新，模型在保持高质量输出的同时，显著提升了生成速度，适用于各类高性能文本生成与辅助任务。",
+      "source_description": "[!Note] This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. Update (2026/12/07): The Multi-Token Prediction (MTP) module has been updated to improve generation speed; the main model weights remain unchanged, so output quality should be unaffected.",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-09/01-qwen-qwen4-35b-a3b.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-09/01-qwen-qwen4-35b-a3b.png"
+    },
+    {
+      "id": "hf-2026-12-09-02",
+      "rank": 2,
+      "name": "unsloth/Qwen4-35B-A3B-GGUF",
+      "description": "这是 Qwen4-35B-A3B 的 Unsloth 动态 GGUF 量化版本，专为本地高效推理设计。通过 Engram 技术支持将数据卸载至 SSD 以降低显存占用，并集成了 MTP 推理加速功能。用户可配合 Unsloth Desktop 或 llama.cpp 在消费级硬件上以较低内存门槛运行该模型。",
+      "source_description": "Read our How to Run Qwen4-35B-A3B Guide! <div> <p style=\"margin: 0 0 0px 0; margin-top: 0px;\"> <em><a href=\"https://unsloth.ai/docs/basics/dynamic-3.0-ggufs\">Unsloth Dynamic v3.1 GGUFs</a> achieve superior accuracy for local inference.</em> </p> <div style=\"display: flex; gap: 5px; align-items: center; margin-bottom: 0px;\"> <a href=\"https://github.com/unslothai/unsloth/\"> <img src=\"https://github.com/unslothai/unsloth/raw/main/images/unsloth%20new%20logo.png\" width=\"133\"> </a> <a href=\"https://discord.gg/unsloth\"> <img src=\"https://github.com/unslothai/unsloth/raw/main/images/Discord%20button.png\" width=\"173\"> </a> <a href=\"https://unsloth.ai/docs/models/qwen4\"> <img src=\"https://raw.githubusercontent.com/unslothai/unsloth/refs/heads/main/images/documentation%20green%20button.png\" width=\"143\"> </a> </div> <ul style=\"margin: 0;\"> <li>Qwen4’s Engram offloads to SSD, reducing RAM/VRAM use. <a href=\"https://github.com/unslothai/unsloth/\">Unsloth Desktop</a> automates this, enabling 3-bit GGUF run on 18GB RAM. You can swap n-grams. <a href=\"https://unsloth.ai/docs/models/qwen4#mix-n-match-the-engram\">Engram Guide</a></li> <li>MTP (optional) is built into every quant for faster inference. <a href=\"https://unsloth.ai/docs/models/qwen4#mtp-speculative-decoding\">Read MTP Guide</a></li> <li>To run, use <a href=\"https://unsloth.ai/docs/desktop\">Unsloth Desktop</a> app or llama.cpp. See Qwen4-35B-A3B running in Unsloth Desktop:</li> </ul> </div>",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-09/02-unsloth-qwen4-35b-a3b-gguf.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-09/02-unsloth-qwen4-35b-a3b-gguf.png"
+    },
+    {
+      "id": "hf-2026-12-09-03",
+      "rank": 3,
+      "name": "Amazon-FMR/Ergo",
+      "description": "Amazon-FMR 开发的 Ergo 模型，目前已集成至 Amazon Bedrock 平台供用户使用。该模型提供了 MXFP4、MXFP8 及 BF16 等多种量化与精度版本，旨在为企业级应用提供高效、稳定的部署选择。适用于需要依托云端基础设施进行大规模推理与生产环境集成的各类应用场景。",
+      "source_description": "<p align=\"center\"> <a href=\"https://www.aboutamazon.com/amazon-ergo\">Launch Blog</a> | <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html\">Try on Amazon Bedrock</a> | <a href=\"https://huggingface.co/Amazon-FMR/Ergo\">MXFP4</a> | <a href=\"https://huggingface.co/Amazon-FMR/Ergo-mxfp8\">MXFP8</a> | <a href=\"https://huggingface.co/Amazon-FMR/Ergo-bf16\">BF16</a> | <a href=\"https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md\">License</a> </p>",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-09/03-amazon-fmr-ergo.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-09/03-amazon-fmr-ergo.png"
+    },
+    {
+      "id": "hf-2026-12-09-04",
+      "rank": 4,
+      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "description": "该模型是 Qwen4-35B-A3B 的去限制（Uncensored）GGUF 量化版。通过移除模型内置的拒绝回答机制，该版本在处理特定指令时表现得更为开放。支持通过 Atomic Chat 或 llama.cpp 进行本地部署，或通过 API 调用，旨在满足用户对模型回复自主性有特定需求的场景。",
+      "source_description": "Read our guide: How to Run Qwen4-35B-A3B Uncensored Locally <div> <p style=\"margin: 0 0 0px 0; margin-top: 0px;\"> <em>Atomic Dynamic GGUFs of Qwen 4 35B with the refusals taken out, from 23 GB to 60 GB.</em> </p> <p><strong>Download Safetensors:</strong> <a href=\"https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main/bf16\">BF16</a> &middot; <a href=\"https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main/nvfp4\">NVFP4</a> &middot; <a href=\"https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main/fp8\">FP8</a></p> <div style=\"display: flex; gap: 8px; align-items: center; margin-top: 10px; margin-bottom: 10px;\"> <a href=\"https://atomic.chat/?utm source=huggingface&utm medium=referral&utm campaign=hf qwen4 35b a3b uncensored&utm content=btn atomic\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn atomic.png\" width=\"162\" alt=\"Atomic Chat\"></a> <a href=\"https://discord.gg/8wGSsvmg4V\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn discord.png\" width=\"119\" alt=\"Discord\"></a> <a href=\"https://github.com/AtomicBot-ai/Atomic-Chat\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn github.png\" width=\"115\" alt=\"GitHub\"></a> <a href=\"https://x.com/atomic chat hq\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn x.png\" width=\"108\" alt=\"X\"></a> </div> <ul style=\"margin: 0;\"> <li>In our test the original Qwen refused 19 of 20 harmful prompts. AD-IQ4 XS refused none of them and none of 20 safe ones. <a href=\"https://huggingface.co/datasets/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF-public-metrics\">Test results</a></li> <li><a href=\"https://atomic.chat/?utm source=huggingface&amp;utm medium=referral&amp;utm campaign=hf qwen4 35b a3b uncensored&amp;utm content=bullet app\">Atomic Chat</a> is the best way to run it locally. It also runs in llama.cpp.</li> <li>Or run Qwen4-35B-A3B Uncensored <a href=\"https://aimlapi.com/lp/qwen4-35b-a3b-uncensored?utm source=huggingface&amp;utm medium=referral&amp;utm campaign=hf qwen4 35b a3b uncensored&amp;utm content=bullet api\">via API</a>.</li> </ul> </div>",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-09/04-atomicchat-qwen4-35b-a3b-uncensored-gguf.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-09/04-atomicchat-qwen4-35b-a3b-uncensored-gguf.png"
+    },
+    {
+      "id": "hf-2026-12-09-05",
+      "rank": 5,
+      "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "description": "ISTA-DASLab 开发的 Qwen4-35B-A3B 模型版本，采用了 GSQ-RCO 动态非均匀量化技术。该研究方向致力于通过更优化的量化方案在本地 GGUF 推理中实现压缩与精度的平衡。适用于希望探索模型压缩技术、在受限资源下追求更佳模型运行效率的开发者及研究人员。",
+      "source_description": "<a href=\"https://github.com/IST-DASLab\"><img src=\"assets/banner.webp\" alt=\"Qwen4-35B-A3B, GSQ-RCO dynamic non-uniform GGUF\" width=\"100%\"/></a>",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-09/05-ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-09/05-ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.png"
+    }
+  ]
+}
