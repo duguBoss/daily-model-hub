@@ -1,0 +1,135 @@
+{
+  "recordDate": "2026-12-12",
+  "source": "https://huggingface.co/models?sort=trending",
+  "limit": 5,
+  "models": [
+    {
+      "rank": 1,
+      "recordDate": "2026-12-12",
+      "modelCard": "assets/huggingface_model_cards/2026-12-12/01-qwen-qwen4-35b-a3b.png",
+      "modelName": "Qwen/Qwen4-35B-A3B",
+      "modelDescription": "Qwen4-35B-A3B 是 Qwen 系列的后训练模型，以 Hugging Face Transformers 格式发布。该模型集成了多令牌预测（MTP）模块，在保持高质量输出的同时显著提升了生成速度。适用于各类推理框架，如 vLLM 和 SGLang，适合需要高效推理能力的开发者和研究人员。",
+      "sourceDescription": "[!Note] This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. Update (2026/12/07): The Multi-Token Prediction (MTP) module has been updated to improve generation speed; the main model weights remain unchanged, so output quality should be unaffected.",
+      "modelUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "cardSummary": "",
+      "author": "Qwen",
+      "downloads": 269386,
+      "likes": 8723,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-08T06:25:25.000Z",
+      "numParameters": 56823261843,
+      "availableInferenceProviders": [
+        {
+          "provider": "deepinfra",
+          "modelStatus": "live",
+          "providerId": "qwen/qwen4-35b-a3b",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": true,
+          "isFastestThroughput": true,
+          "isModelAuthor": false,
+          "tokensPerSecond": 176,
+          "pricingOutput": 0.36
+        },
+        {
+          "provider": "featherless-ai",
+          "modelStatus": "live",
+          "providerId": "qwen/qwen4-35b-a3b",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 122,
+          "pricingOutput": 0.36
+        },
+        {
+          "provider": "primeintellect",
+          "modelStatus": "live",
+          "providerId": "qwen/qwen4-35b-a3b",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 144,
+          "pricingOutput": 0.36
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "recordDate": "2026-12-12",
+      "modelCard": "assets/huggingface_model_cards/2026-12-12/02-unsloth-qwen4-35b-a3b-gguf.png",
+      "modelName": "unsloth/Qwen4-35B-A3B-GGUF",
+      "modelDescription": "此版本提供适用于本地推理的 Unsloth 动态 GGUF 格式。通过 Engram 技术将数据卸载至 SSD，大幅降低了内存（RAM/VRAM）需求，支持在较低硬件配置上运行。同时内置 MTP 加速模块，特别适合通过 Unsloth Desktop 或 llama.cpp 进行高性能的本地化部署与实验。",
+      "sourceDescription": "Read our How to Run Qwen4-35B-A3B Guide! <div> <p style=\"margin: 0 0 0px 0; margin-top: 0px;\"> <em><a href=\"https://unsloth.ai/docs/basics/dynamic-3.0-ggufs\">Unsloth Dynamic v3.1 GGUFs</a> achieve superior accuracy for local inference.</em> </p> <div style=\"display: flex; gap: 5px; align-items: center; margin-bottom: 0px;\"> <a href=\"https://github.com/unslothai/unsloth/\"> <img src=\"https://github.com/unslothai/unsloth/raw/main/images/unsloth%20new%20logo.png\" width=\"133\"> </a> <a href=\"https://discord.gg/unsloth\"> <img src=\"https://github.com/unslothai/unsloth/raw/main/images/Discord%20button.png\" width=\"173\"> </a> <a href=\"https://unsloth.ai/docs/models/qwen4\"> <img src=\"https://raw.githubusercontent.com/unslothai/unsloth/refs/heads/main/images/documentation%20green%20button.png\" width=\"143\"> </a> </div> <ul style=\"margin: 0;\"> <li>Qwen4’s Engram offloads to SSD, reducing RAM/VRAM use. <a href=\"https://github.com/unslothai/unsloth/\">Unsloth Desktop</a> automates this, enabling 3-bit GGUF run on 18GB RAM. You can swap n-grams. <a href=\"https://unsloth.ai/docs/models/qwen4#mix-n-match-the-engram\">Engram Guide</a></li> <li>MTP (optional) is built into every quant for faster inference. <a href=\"https://unsloth.ai/docs/models/qwen4#mtp-speculative-decoding\">Read MTP Guide</a></li> <li>To run, use <a href=\"https://unsloth.ai/docs/desktop\">Unsloth Desktop</a> app or llama.cpp. See Qwen4-35B-A3B running in Unsloth Desktop:</li> </ul> </div>",
+      "modelUrl": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "cardSummary": "",
+      "author": "unsloth",
+      "downloads": 26277564,
+      "likes": 3509,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-09T11:43:14.000Z",
+      "numParameters": 56376690560,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 3,
+      "recordDate": "2026-12-12",
+      "modelCard": "assets/huggingface_model_cards/2026-12-12/03-ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.png",
+      "modelName": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "modelDescription": "该模型采用 GSQ-RCO 动态非均匀量化技术，提供 GGUF 格式版本。通过特定的量化手段，旨在在保持模型精度的同时优化模型大小和推理效率。适用于追求特定量化性能优化、有本地部署需求，且希望在硬件资源受限环境下运行高性能大模型的用户。",
+      "sourceDescription": "<a href=\"https://github.com/IST-DASLab\"><img src=\"assets/banner.webp\" alt=\"Qwen4-35B-A3B, GSQ-RCO dynamic non-uniform GGUF\" width=\"100%\"/></a>",
+      "modelUrl": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "cardSummary": "",
+      "author": "ISTA-DASLab",
+      "downloads": 3618347,
+      "likes": 1838,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-08T09:39:40.000Z",
+      "numParameters": 20480458752,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 4,
+      "recordDate": "2026-12-12",
+      "modelCard": "assets/huggingface_model_cards/2026-12-12/04-atomicchat-qwen4-35b-a3b-uncensored-gguf.png",
+      "modelName": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "modelDescription": "此版本为 Qwen4-35B-A3B 的无审查版，移除了原模型中大部分的回复拒绝机制，并包含了修复 LoRA 以提升输出效率。该版本主要面向需要处理不受限制内容的用户，可通过 Atomic Chat 或 llama.cpp 在本地运行，亦支持 API 调用，适用于对模型行为控制有特殊需求的应用场景。",
+      "sourceDescription": "Read our guide: How to Run Qwen4-35B-A3B Uncensored Locally <div> <p style=\"margin: 0 0 0px 0; margin-top: 0px;\"> <em>Atomic Dynamic GGUFs of Qwen 4 35B with the refusals taken out, from 23 GB to 60 GB.</em> </p> <p><strong>v6 + Repair LoRA</strong> used 19.1% fewer output tokens and reduced completion time by 17.1% across eight formats. <a href=\"#performance-across-all-eight-gguf-formats\">See results</a> · <a href=\"#run-v6-with-the-repair-lora\">Run with LoRA</a></p> <p><strong>Download Uncensored 1.8 Safetensors:</strong> <a href=\"https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main/bf16\">BF16 1.8</a> &middot; <a href=\"https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main/nvfp4\">NVFP4 1.8</a> &middot; <a href=\"https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main/fp8\">FP8 1.8</a></p> <div style=\"display: flex; gap: 8px; align-items: center; margin-top: 10px; margin-bottom: 10px;\"> <a href=\"https://atomic.chat/?utm source=huggingface&utm medium=referral&utm campaign=hf qwen4 35b a3b uncensored&utm content=btn atomic\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn atomic.png\" width=\"162\" alt=\"Atomic Chat\"></a> <a href=\"https://discord.gg/8wGSsvmg4V\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn discord.png\" width=\"119\" alt=\"Discord\"></a> <a href=\"https://github.com/AtomicBot-ai/Atomic-Chat\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn github.png\" width=\"115\" alt=\"GitHub\"></a> <a href=\"https://x.com/atomic chat hq\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn x.png\" width=\"108\" alt=\"X\"></a> </div> <ul style=\"margin: 0;\"> <li>In our test the original Qwen refused 19 of 20 harmful prompts. AD-IQ4 XS refused none of them and none of 20 safe ones. <a href=\"https://huggingface.co/datasets/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF-public-metrics\">Test results</a></li> <li><a href=\"https://atomic.chat/?utm source=huggingface&amp;utm medium=referral&amp;utm campaign=hf qwen4 35b a3b uncensored&amp;utm content=bullet app\">Atomic Chat</a> is the best way to run it locally. It also runs in llama.cpp.</li> <li>Or run Qwen4-35B-A3B Uncensored <a href=\"https://aimlapi.com/lp/qwen4-35b-a3b-uncensored?utm source=huggingface&amp;utm medium=referral&amp;utm campaign=hf qwen4 35b a3b uncensored&amp;utm content=bullet api\">via API</a>.</li> </ul> <p>Downloads and guides: <a href=\"#uncensored-18-safetensors\">Safetensors 1.8</a> · <a href=\"#downloads-with-a-separate-n-gram-table\">Split GGUFs</a> · <a href=\"https://atomic.chat/blog/guides/how-to-run-qwen-4-35b-uncensored-locally?utm source=huggingface&utm medium=referral&utm campaign=hf qwen4 35b a3b uncensored\">Atomic Chat guide</a> · <a href=\"https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main/recompute-20261205\">1.5 GGUF build</a></p> </div>",
+      "modelUrl": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cardSummary": "",
+      "author": "AtomicChat",
+      "downloads": 8804525,
+      "likes": 3158,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-11T22:44:49.000Z",
+      "numParameters": 26817024,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 5,
+      "recordDate": "2026-12-12",
+      "modelCard": "assets/huggingface_model_cards/2026-12-12/05-ideogram-ai-ideogram-4-6-dev.png",
+      "modelName": "ideogram-ai/Ideogram-4.6-dev",
+      "modelDescription": "Ideogram-4.6-dev 是 Ideogram AI 推出的开发版本模型，专注于先进的图像生成与处理任务。该模型旨在提供高质量的视觉内容创作能力，支持复杂的指令理解，适用于图形设计、艺术创作及各类需要高性能图像生成技术的研发与应用场景。",
+      "sourceDescription": "<p align=\"center\"><a href=\"https://ideogram.ai/\" target=\" blank\" rel=\"noopener noreferrer\"><picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/ideogram-oss/ideogram4.6/main/assets/ideogram logo darkmode.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/ideogram-oss/ideogram4.6/main/assets/ideogram logo.svg\"> <img src=\"https://raw.githubusercontent.com/ideogram-oss/ideogram4.6/main/assets/ideogram logo.svg\" alt=\"Ideogram\" width=\"500\"> </picture></a></p>",
+      "modelUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "cardSummary": "",
+      "author": "ideogram-ai",
+      "downloads": 5285,
+      "likes": 863,
+      "pipelineTag": "image-to-image",
+      "lastModified": "2026-12-09T18:25:56.000Z",
+      "numParameters": 9281661568,
+      "availableInferenceProviders": []
+    }
+  ]
+}
