@@ -1,0 +1,248 @@
+{
+  "recordDate": "2026-12-15",
+  "source": "https://huggingface.co/models?sort=trending",
+  "limit": 5,
+  "models": [
+    {
+      "rank": 1,
+      "recordDate": "2026-12-15",
+      "modelCard": "assets/huggingface_model_cards/2026-12-15/01-deepseek-ai-deepseek-v4-1-flash-1214.png",
+      "modelName": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "modelDescription": "DeepSeek-V4.1-Flash-1214 是由深度求索开发的轻量化大语言模型版本。该模型主打高效推理性能，旨在在保持核心智能水平的同时显著降低计算延迟与资源消耗。适用于实时交互、高并发对话系统以及对响应速度有严格要求的生产环境应用，为开发者提供更具性价比的部署方案。",
+      "sourceDescription": "<!-- markdownlint-disable first-line-h1 --> <!-- markdownlint-disable html --> <!-- markdownlint-disable no-duplicate-header -->",
+      "modelUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "cardSummary": "",
+      "author": "deepseek-ai",
+      "downloads": 22018,
+      "likes": 2658,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-14T15:00:11.000Z",
+      "numParameters": 763205315794,
+      "availableInferenceProviders": [
+        {
+          "provider": "baseten",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": true,
+          "isModelAuthor": false,
+          "tokensPerSecond": 228,
+          "pricingOutput": 1.2
+        },
+        {
+          "provider": "cloudflare",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 81,
+          "pricingOutput": 0.6
+        },
+        {
+          "provider": "cohere",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 155,
+          "pricingOutput": 0.5
+        },
+        {
+          "provider": "deepinfra",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": true,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 86,
+          "pricingOutput": 0.294
+        },
+        {
+          "provider": "featherless-ai",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 166.5,
+          "pricingOutput": 0.6
+        },
+        {
+          "provider": "fireworks-ai",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 221,
+          "pricingOutput": 0.6
+        },
+        {
+          "provider": "parasail",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 90,
+          "pricingOutput": 0.6
+        },
+        {
+          "provider": "primeintellect",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 204,
+          "pricingOutput": 0.48
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "recordDate": "2026-12-15",
+      "modelCard": "assets/huggingface_model_cards/2026-12-15/02-qwen-qwen4-35b-a3b.png",
+      "modelName": "Qwen/Qwen4-35B-A3B",
+      "modelDescription": "Qwen4-35B-A3B 是通义千问系列的高性能模型，采用先进的架构设计。该版本集成了多 Token 预测（MTP）模块，进一步优化了生成速度与推理效率。它完全兼容主流的 Transformers、vLLM 和 SGLang 等推理框架，广泛适用于复杂的文本生成、深度逻辑推理及各类大规模语言模型任务。",
+      "sourceDescription": "[!Note] This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. Update (2026/12/07): The Multi-Token Prediction (MTP) module has been updated to improve generation speed; the main model weights remain unchanged, so output quality should be unaffected.",
+      "modelUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "cardSummary": "",
+      "author": "Qwen",
+      "downloads": 331870,
+      "likes": 9828,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-08T06:25:25.000Z",
+      "numParameters": 56823261843,
+      "availableInferenceProviders": [
+        {
+          "provider": "deepinfra",
+          "modelStatus": "live",
+          "providerId": "qwen/qwen4-35b-a3b",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": true,
+          "isFastestThroughput": true,
+          "isModelAuthor": false,
+          "tokensPerSecond": 159,
+          "pricingOutput": 0.36
+        },
+        {
+          "provider": "featherless-ai",
+          "modelStatus": "live",
+          "providerId": "qwen/qwen4-35b-a3b",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 105,
+          "pricingOutput": 0.36
+        },
+        {
+          "provider": "primeintellect",
+          "modelStatus": "live",
+          "providerId": "qwen/qwen4-35b-a3b",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 137,
+          "pricingOutput": 0.36
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "recordDate": "2026-12-15",
+      "modelCard": "assets/huggingface_model_cards/2026-12-15/03-atomicchat-qwen4-35b-a3b-uncensored-gguf.png",
+      "modelName": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "modelDescription": "AtomicChat 版 Qwen4-35B-A3B-Uncensored 是一款移除安全对齐限制的本地化模型，以 GGUF 格式分发。该版本通过 v6 修复 LoRA 优化了生成效率，旨在提供更灵活的表达能力。主要面向寻求本地部署、自由度极高的研究人员和开发者，支持在个人设备上进行高强度的对话与创意写作任务。",
+      "sourceDescription": "Read our guide: How to Run Qwen4-35B-A3B Uncensored Locally <div> <p style=\"margin: 0 0 0px 0; margin-top: 0px;\"> <em>Atomic Dynamic GGUFs of Qwen4-35B-A3B Uncensored. Choose the original 1.8 release or v6 with a separate Repair LoRA.</em> </p> <div style=\"display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; margin-bottom: 10px;\"> <a href=\"https://atomic.chat/?utm source=huggingface&utm medium=referral&utm campaign=hf qwen4 35b a3b uncensored&utm content=btn atomic\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn atomic.png\" width=\"162\" alt=\"Atomic Chat\"></a> <a href=\"https://discord.gg/8wGSsvmg4V\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn discord.png\" width=\"119\" alt=\"Discord\"></a> <a href=\"https://github.com/AtomicBot-ai/Atomic-Chat\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn github.png\" width=\"115\" alt=\"GitHub\"></a> <a href=\"https://x.com/atomic chat hq\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn x.png\" width=\"108\" alt=\"X\"></a> </div> <ul style=\"margin: 0;\"> <li>Across 2,400 paired runs, v6 with Repair used 19.1% fewer output tokens and took 17.1% less time than 1.8. <a href=\"#performance-across-all-eight-gguf-formats\">Compare all eight formats</a>.</li> <li><a href=\"https://atomic.chat/?utm source=huggingface&amp;utm medium=referral&amp;utm campaign=hf qwen4 35b a3b uncensored&amp;utm content=bullet app\">Atomic Chat</a> and llama.cpp run Qwen4 locally. <a href=\"#choose-a-gguf-version\">Download the GGUF shards</a> or <a href=\"#run-v6-with-the-repair-lora\">run v6 with Repair</a>.</li> <li>For other formats, see <a href=\"#uncensored-18-safetensors\">1.8 Safetensors</a>, <a href=\"#downloads-with-a-separate-n-gram-table\">GGUFs with a separate n-gram table</a> or <a href=\"https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-MLX-AD-4bit\">4-bit MLX</a>.</li> <li>Explore the <a href=\"https://huggingface.co/collections/AtomicChat/qwen4-35b-a3b-uncensored-6b12666ecac890776f865b5d\">Uncensored collection</a> or run Qwen4 Uncensored <a href=\"https://aimlapi.com/lp/qwen4-35b-a3b-uncensored?utm source=huggingface&amp;utm medium=referral&amp;utm campaign=hf qwen4 35b a3b uncensored&amp;utm content=bullet api\">via API</a>.</li> </ul> </div>",
+      "modelUrl": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cardSummary": "",
+      "author": "AtomicChat",
+      "downloads": 12116254,
+      "likes": 3763,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-14T18:06:28.000Z",
+      "numParameters": 26817024,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 4,
+      "recordDate": "2026-12-15",
+      "modelCard": "assets/huggingface_model_cards/2026-12-15/04-ideogram-ai-ideogram-4-6-dev.png",
+      "modelName": "ideogram-ai/Ideogram-4.6-dev",
+      "modelDescription": "Ideogram-4.6-dev 是由 Ideogram 团队开发的高性能视觉生成模型。该版本侧重于提升图像的构图能力、细节还原度以及对文字排版的精确控制。作为开发者预览版本，它主要用于辅助创意设计、图像合成及复杂视觉内容的自动创作，是设计从业者和艺术创作者探索 AI 图像生成领域的重要工具。",
+      "sourceDescription": "<p align=\"center\"><a href=\"https://ideogram.ai/\" target=\" blank\" rel=\"noopener noreferrer\"><picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/ideogram-oss/ideogram4.6/main/assets/ideogram logo darkmode.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/ideogram-oss/ideogram4.6/main/assets/ideogram logo.svg\"> <img src=\"https://raw.githubusercontent.com/ideogram-oss/ideogram4.6/main/assets/ideogram logo.svg\" alt=\"Ideogram\" width=\"500\"> </picture></a></p>",
+      "modelUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "cardSummary": "",
+      "author": "ideogram-ai",
+      "downloads": 7989,
+      "likes": 1167,
+      "pipelineTag": "image-to-image",
+      "lastModified": "2026-12-09T18:25:56.000Z",
+      "numParameters": 9281661568,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 5,
+      "recordDate": "2026-12-15",
+      "modelCard": "assets/huggingface_model_cards/2026-12-15/05-ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.png",
+      "modelName": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "modelDescription": "ISTA-DASLab 发布的 Qwen4-35B-A3B-GSQ-RCO-GGUF 是一款基于 GSQ-RCO 技术优化的量化版模型。通过动态非均匀量化技术，该模型在显著压缩体积的同时，尽可能保留了原模型的高精度推理能力。它主要服务于硬件资源有限、需要进行本地离线部署的用户，特别是在边缘计算环境中实现高效的语言理解与生成。",
+      "sourceDescription": "<a href=\"https://github.com/IST-DASLab\"><img src=\"assets/banner.webp\" alt=\"Qwen4-35B-A3B, GSQ-RCO dynamic non-uniform GGUF\" width=\"100%\"/></a>",
+      "modelUrl": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "cardSummary": "",
+      "author": "ISTA-DASLab",
+      "downloads": 4766974,
+      "likes": 2231,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-08T09:39:40.000Z",
+      "numParameters": 20480458752,
+      "availableInferenceProviders": []
+    }
+  ]
+}

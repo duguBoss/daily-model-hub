@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-15",
+  "title": "🔥Deepseek1214重磅发布是由深度求索能力再升级",
+  "covers": [
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-15/01-deepseek-ai-deepseek-v4-1-flash-1214.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-15/02-qwen-qwen4-35b-a3b.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-15/03-atomicchat-qwen4-35b-a3b-uncensored-gguf.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-15/04-ideogram-ai-ideogram-4-6-dev.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-15/05-ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.png"
+  ],
+  "songs": [
+    {
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "artist": "deepseek-ai"
+    },
+    {
+      "name": "Qwen4-35B-A3B",
+      "artist": "Qwen"
+    },
+    {
+      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+      "artist": "AtomicChat"
+    },
+    {
+      "name": "Ideogram-4.6-dev",
+      "artist": "ideogram-ai"
+    },
+    {
+      "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "artist": "ISTA-DASLab"
+    }
+  ],
+  "weixin_html": "<section data-side-margin=\"0\" style=\"margin:0;padding:0;width:100%;box-sizing:border-box;background-color:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.75;color:#1f2937;overflow:hidden;\"><section style=\"margin:0;padding:0;width:100%;\"><img src=\"https://mmbiz.qpic.cn/mmbiz_gif/xm1dT1jCe8lIO3P2oFVtd1x040PKGCRPN033gUTrHQQz0Licdqug5X1QgUPQBRCicoTqdYMrpgk7etibXLkK9rwcg/0?wx_fmt=gif&amp;from=appmsg\" alt=\"关注提示\" style=\"display:block;width:100%;height:auto;border:0;\" /></section><section style=\"margin:0;padding:24px 0 8px;background:linear-gradient(180deg,#fff8f1 0%,#ffffff 100%);\"><section style=\"margin:0;padding:0 16px 20px;\"><p style=\"margin:0 0 10px;font-size:12px;line-height:1.4;color:#f97316;letter-spacing:0.08em;font-weight:700;text-transform:uppercase;\">Daily Model Hub</p><h1 style=\"margin:0;font-size:22px;line-height:1.4;color:#111827;font-weight:800;\">每日精选HuggingFace热门模型</h1><p style=\"margin:12px 0 0;font-size:13px;line-height:1.6;color:#6b7280;\">2026-12-15 · Hugging Face 热门模型速览</p></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#1 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-15/01-deepseek-ai-deepseek-v4-1-flash-1214.png\" alt=\"deepseek-ai/DeepSeek-V4.1-Flash-1214\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">deepseek-ai/DeepSeek-V4.1-Flash-1214</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">DeepSeek-V4.1-Flash-1214 是由深度求索开发的轻量化大语言模型版本。该模型主打高效推理性能，旨在在保持核心智能水平的同时显著降低计算延迟与资源消耗。适用于实时交互、高并发对话系统以及对响应速度有严格要求的生产环境应用，为开发者提供更具性价比的部署方案。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#2 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-15/02-qwen-qwen4-35b-a3b.png\" alt=\"Qwen/Qwen4-35B-A3B\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">Qwen/Qwen4-35B-A3B</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Qwen4-35B-A3B 是通义千问系列的高性能模型，采用先进的架构设计。该版本集成了多 Token 预测（MTP）模块，进一步优化了生成速度与推理效率。它完全兼容主流的 Transformers、vLLM 和 SGLang 等推理框架，广泛适用于复杂的文本生成、深度逻辑推理及各类大规模语言模型任务。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#3 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-15/03-atomicchat-qwen4-35b-a3b-uncensored-gguf.png\" alt=\"AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">AtomicChat 版 Qwen4-35B-A3B-Uncensored 是一款移除安全对齐限制的本地化模型，以 GGUF 格式分发。该版本通过 v6 修复 LoRA 优化了生成效率，旨在提供更灵活的表达能力。主要面向寻求本地部署、自由度极高的研究人员和开发者，支持在个人设备上进行高强度的对话与创意写作任务。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#4 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-15/04-ideogram-ai-ideogram-4-6-dev.png\" alt=\"ideogram-ai/Ideogram-4.6-dev\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">ideogram-ai/Ideogram-4.6-dev</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Ideogram-4.6-dev 是由 Ideogram 团队开发的高性能视觉生成模型。该版本侧重于提升图像的构图能力、细节还原度以及对文字排版的精确控制。作为开发者预览版本，它主要用于辅助创意设计、图像合成及复杂视觉内容的自动创作，是设计从业者和艺术创作者探索 AI 图像生成领域的重要工具。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#5 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-15/05-ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.png\" alt=\"ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">ISTA-DASLab 发布的 Qwen4-35B-A3B-GSQ-RCO-GGUF 是一款基于 GSQ-RCO 技术优化的量化版模型。通过动态非均匀量化技术，该模型在显著压缩体积的同时，尽可能保留了原模型的高精度推理能力。它主要服务于硬件资源有限、需要进行本地离线部署的用户，特别是在边缘计算环境中实现高效的语言理解与生成。</p></section></section></section><section style=\"margin:0;padding:0;width:100%;\"><img src=\"https://mmbiz.qpic.cn/mmbiz_gif/qHfXxy1pes1eXWicJWxHTLGxL323Gh029A2JkOLQP3EibEUYlkLeB2vgvuhnUoyqoPg1etjxySFodeOgR45dHqS2s2kZ8KyjA65MCPMPbBBGo/0?wx_fmt=gif\" alt=\"底部引导\" style=\"display:block;width:100%;height:auto;border:0;\" /></section></section>",
+  "generation": {
+    "ai_enabled": true,
+    "ai_success": true,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite-preview",
+    "error": "",
+    "fallback_used": false,
+    "model_count": 5,
+    "generated_at": "2026-12-15T15:57:31.806377"
+  },
+  "source_top_urls": [
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  ],
+  "new_urls": [
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  ],
+  "models": [
+    {
+      "id": "hf-2026-12-15-01",
+      "rank": 1,
+      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "description": "DeepSeek-V4.1-Flash-1214 是由深度求索开发的轻量化大语言模型版本。该模型主打高效推理性能，旨在在保持核心智能水平的同时显著降低计算延迟与资源消耗。适用于实时交互、高并发对话系统以及对响应速度有严格要求的生产环境应用，为开发者提供更具性价比的部署方案。",
+      "source_description": "<!-- markdownlint-disable first-line-h1 --> <!-- markdownlint-disable html --> <!-- markdownlint-disable no-duplicate-header -->",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-15/01-deepseek-ai-deepseek-v4-1-flash-1214.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-15/01-deepseek-ai-deepseek-v4-1-flash-1214.png"
+    },
+    {
+      "id": "hf-2026-12-15-02",
+      "rank": 2,
+      "name": "Qwen/Qwen4-35B-A3B",
+      "description": "Qwen4-35B-A3B 是通义千问系列的高性能模型，采用先进的架构设计。该版本集成了多 Token 预测（MTP）模块，进一步优化了生成速度与推理效率。它完全兼容主流的 Transformers、vLLM 和 SGLang 等推理框架，广泛适用于复杂的文本生成、深度逻辑推理及各类大规模语言模型任务。",
+      "source_description": "[!Note] This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. Update (2026/12/07): The Multi-Token Prediction (MTP) module has been updated to improve generation speed; the main model weights remain unchanged, so output quality should be unaffected.",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-15/02-qwen-qwen4-35b-a3b.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-15/02-qwen-qwen4-35b-a3b.png"
+    },
+    {
+      "id": "hf-2026-12-15-03",
+      "rank": 3,
+      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "description": "AtomicChat 版 Qwen4-35B-A3B-Uncensored 是一款移除安全对齐限制的本地化模型，以 GGUF 格式分发。该版本通过 v6 修复 LoRA 优化了生成效率，旨在提供更灵活的表达能力。主要面向寻求本地部署、自由度极高的研究人员和开发者，支持在个人设备上进行高强度的对话与创意写作任务。",
+      "source_description": "Read our guide: How to Run Qwen4-35B-A3B Uncensored Locally <div> <p style=\"margin: 0 0 0px 0; margin-top: 0px;\"> <em>Atomic Dynamic GGUFs of Qwen4-35B-A3B Uncensored. Choose the original 1.8 release or v6 with a separate Repair LoRA.</em> </p> <div style=\"display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; margin-bottom: 10px;\"> <a href=\"https://atomic.chat/?utm source=huggingface&utm medium=referral&utm campaign=hf qwen4 35b a3b uncensored&utm content=btn atomic\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn atomic.png\" width=\"162\" alt=\"Atomic Chat\"></a> <a href=\"https://discord.gg/8wGSsvmg4V\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn discord.png\" width=\"119\" alt=\"Discord\"></a> <a href=\"https://github.com/AtomicBot-ai/Atomic-Chat\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn github.png\" width=\"115\" alt=\"GitHub\"></a> <a href=\"https://x.com/atomic chat hq\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn x.png\" width=\"108\" alt=\"X\"></a> </div> <ul style=\"margin: 0;\"> <li>Across 2,400 paired runs, v6 with Repair used 19.1% fewer output tokens and took 17.1% less time than 1.8. <a href=\"#performance-across-all-eight-gguf-formats\">Compare all eight formats</a>.</li> <li><a href=\"https://atomic.chat/?utm source=huggingface&amp;utm medium=referral&amp;utm campaign=hf qwen4 35b a3b uncensored&amp;utm content=bullet app\">Atomic Chat</a> and llama.cpp run Qwen4 locally. <a href=\"#choose-a-gguf-version\">Download the GGUF shards</a> or <a href=\"#run-v6-with-the-repair-lora\">run v6 with Repair</a>.</li> <li>For other formats, see <a href=\"#uncensored-18-safetensors\">1.8 Safetensors</a>, <a href=\"#downloads-with-a-separate-n-gram-table\">GGUFs with a separate n-gram table</a> or <a href=\"https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-MLX-AD-4bit\">4-bit MLX</a>.</li> <li>Explore the <a href=\"https://huggingface.co/collections/AtomicChat/qwen4-35b-a3b-uncensored-6b12666ecac890776f865b5d\">Uncensored collection</a> or run Qwen4 Uncensored <a href=\"https://aimlapi.com/lp/qwen4-35b-a3b-uncensored?utm source=huggingface&amp;utm medium=referral&amp;utm campaign=hf qwen4 35b a3b uncensored&amp;utm content=bullet api\">via API</a>.</li> </ul> </div>",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-15/03-atomicchat-qwen4-35b-a3b-uncensored-gguf.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-15/03-atomicchat-qwen4-35b-a3b-uncensored-gguf.png"
+    },
+    {
+      "id": "hf-2026-12-15-04",
+      "rank": 4,
+      "name": "ideogram-ai/Ideogram-4.6-dev",
+      "description": "Ideogram-4.6-dev 是由 Ideogram 团队开发的高性能视觉生成模型。该版本侧重于提升图像的构图能力、细节还原度以及对文字排版的精确控制。作为开发者预览版本，它主要用于辅助创意设计、图像合成及复杂视觉内容的自动创作，是设计从业者和艺术创作者探索 AI 图像生成领域的重要工具。",
+      "source_description": "<p align=\"center\"><a href=\"https://ideogram.ai/\" target=\" blank\" rel=\"noopener noreferrer\"><picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/ideogram-oss/ideogram4.6/main/assets/ideogram logo darkmode.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/ideogram-oss/ideogram4.6/main/assets/ideogram logo.svg\"> <img src=\"https://raw.githubusercontent.com/ideogram-oss/ideogram4.6/main/assets/ideogram logo.svg\" alt=\"Ideogram\" width=\"500\"> </picture></a></p>",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-15/04-ideogram-ai-ideogram-4-6-dev.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-15/04-ideogram-ai-ideogram-4-6-dev.png"
+    },
+    {
+      "id": "hf-2026-12-15-05",
+      "rank": 5,
+      "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "description": "ISTA-DASLab 发布的 Qwen4-35B-A3B-GSQ-RCO-GGUF 是一款基于 GSQ-RCO 技术优化的量化版模型。通过动态非均匀量化技术，该模型在显著压缩体积的同时，尽可能保留了原模型的高精度推理能力。它主要服务于硬件资源有限、需要进行本地离线部署的用户，特别是在边缘计算环境中实现高效的语言理解与生成。",
+      "source_description": "<a href=\"https://github.com/IST-DASLab\"><img src=\"assets/banner.webp\" alt=\"Qwen4-35B-A3B, GSQ-RCO dynamic non-uniform GGUF\" width=\"100%\"/></a>",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-15/05-ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-15/05-ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.png"
+    }
+  ]
+}
