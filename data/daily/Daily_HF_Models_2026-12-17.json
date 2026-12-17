@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-17",
+  "title": "🔥Deepseek1214重磅发布是开发的一款能力再升级",
+  "covers": [
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-17/01-deepseek-ai-deepseek-v4-1-flash-1214.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-17/02-qwen-qwen4-35b-a3b.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-17/03-atomicchat-qwen4-35b-a3b-uncensored-gguf.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-17/04-ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-17/05-ace-music-ace-music-v1-flash.png"
+  ],
+  "songs": [
+    {
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "artist": "deepseek-ai"
+    },
+    {
+      "name": "Qwen4-35B-A3B",
+      "artist": "Qwen"
+    },
+    {
+      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+      "artist": "AtomicChat"
+    },
+    {
+      "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "artist": "ISTA-DASLab"
+    },
+    {
+      "name": "ACE-Music-V1-Flash",
+      "artist": "ACE-Music"
+    }
+  ],
+  "weixin_html": "<section data-side-margin=\"0\" style=\"margin:0;padding:0;width:100%;box-sizing:border-box;background-color:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.75;color:#1f2937;overflow:hidden;\"><section style=\"margin:0;padding:0;width:100%;\"><img src=\"https://mmbiz.qpic.cn/mmbiz_gif/xm1dT1jCe8lIO3P2oFVtd1x040PKGCRPN033gUTrHQQz0Licdqug5X1QgUPQBRCicoTqdYMrpgk7etibXLkK9rwcg/0?wx_fmt=gif&amp;from=appmsg\" alt=\"关注提示\" style=\"display:block;width:100%;height:auto;border:0;\" /></section><section style=\"margin:0;padding:24px 0 8px;background:linear-gradient(180deg,#fff8f1 0%,#ffffff 100%);\"><section style=\"margin:0;padding:0 16px 20px;\"><p style=\"margin:0 0 10px;font-size:12px;line-height:1.4;color:#f97316;letter-spacing:0.08em;font-weight:700;text-transform:uppercase;\">Daily Model Hub</p><h1 style=\"margin:0;font-size:22px;line-height:1.4;color:#111827;font-weight:800;\">每日精选HuggingFace热门模型</h1><p style=\"margin:12px 0 0;font-size:13px;line-height:1.6;color:#6b7280;\">2026-12-17 · Hugging Face 热门模型速览</p></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#1 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-17/01-deepseek-ai-deepseek-v4-1-flash-1214.png\" alt=\"deepseek-ai/DeepSeek-V4.1-Flash-1214\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">deepseek-ai/DeepSeek-V4.1-Flash-1214</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">DeepSeek-V4.1-Flash-1214 是 DeepSeek 开发的一款高性能轻量化语言模型。该模型旨在通过深度优化实现更快的响应速度与高效率的推理能力，适配对延迟敏感的任务场景。它继承了 DeepSeek 系列在上下文处理与指令遵循方面的核心优势，适用于实时问答、长文本分析及各种需要快速响应的文本生成任务。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#2 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-17/02-qwen-qwen4-35b-a3b.png\" alt=\"Qwen/Qwen4-35B-A3B\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">Qwen/Qwen4-35B-A3B</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Qwen4-35B-A3B 是阿里通义千问系列的一款中大规模语言模型，采用先进的架构设计，支持 Hugging Face Transformers 及 vLLM 等主流框架。该模型近期更新了多令牌预测（MTP）模块以显著提升生成速度。它在保持高质量输出的同时优化了推理效率，非常适合学术研究、复杂逻辑推理及大规模企业级应用落地。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#3 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-17/03-atomicchat-qwen4-35b-a3b-uncensored-gguf.png\" alt=\"AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF 是基于 Qwen4-35B-A3B 构建的去审查版本，并提供 GGUF 格式以支持本地化部署。该模型移除了内容过滤限制，赋予用户更灵活的内容生成空间。通过集成轻量化量化技术和可选的 Repair LoRA，该模型在保持计算性能的同时，为需要特定语境或无偏见内容创作的用户提供了高效的本地化运行方案。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#4 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-17/04-ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.png\" alt=\"ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF 是针对 Qwen4-35B-A3B 进行深度量化优化的版本。该模型采用了 GSQ-RCO 非均匀动态量化技术，显著降低了内存占用并提升了硬件运行效率。此版本特别适合计算资源受限但需要高性能大模型支持的本地应用场景，确保在保证模型推理精度的前提下，实现在消费级硬件上的高效运行。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#5 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-17/05-ace-music-ace-music-v1-flash.png\" alt=\"ACE-Music/ACE-Music-V1-Flash\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">ACE-Music/ACE-Music-V1-Flash</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">ACE-Music-V1-Flash 是专注于音乐生成的专用模型，采用了先进的循环生成机制，旨在实现业内领先的音乐创作效果。该模型支持高质量音频序列的快速生成，适用于音乐制作人、作曲家及创意开发者。它不仅提供了高效的生成流程，还通过开源社区支持和多平台兼容性，为自动化音乐编曲及智能化辅助创作提供了专业工具。</p></section></section></section><section style=\"margin:0;padding:0;width:100%;\"><img src=\"https://mmbiz.qpic.cn/mmbiz_gif/qHfXxy1pes1eXWicJWxHTLGxL323Gh029A2JkOLQP3EibEUYlkLeB2vgvuhnUoyqoPg1etjxySFodeOgR45dHqS2s2kZ8KyjA65MCPMPbBBGo/0?wx_fmt=gif\" alt=\"底部引导\" style=\"display:block;width:100%;height:auto;border:0;\" /></section></section>",
+  "generation": {
+    "ai_enabled": true,
+    "ai_success": true,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite-preview",
+    "error": "",
+    "fallback_used": false,
+    "model_count": 5,
+    "generated_at": "2026-12-17T02:04:57.168693"
+  },
+  "source_top_urls": [
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+  ],
+  "new_urls": [
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+  ],
+  "models": [
+    {
+      "id": "hf-2026-12-17-01",
+      "rank": 1,
+      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "description": "DeepSeek-V4.1-Flash-1214 是 DeepSeek 开发的一款高性能轻量化语言模型。该模型旨在通过深度优化实现更快的响应速度与高效率的推理能力，适配对延迟敏感的任务场景。它继承了 DeepSeek 系列在上下文处理与指令遵循方面的核心优势，适用于实时问答、长文本分析及各种需要快速响应的文本生成任务。",
+      "source_description": "<!-- markdownlint-disable first-line-h1 --> <!-- markdownlint-disable html --> <!-- markdownlint-disable no-duplicate-header -->",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-17/01-deepseek-ai-deepseek-v4-1-flash-1214.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-17/01-deepseek-ai-deepseek-v4-1-flash-1214.png"
+    },
+    {
+      "id": "hf-2026-12-17-02",
+      "rank": 2,
+      "name": "Qwen/Qwen4-35B-A3B",
+      "description": "Qwen4-35B-A3B 是阿里通义千问系列的一款中大规模语言模型，采用先进的架构设计，支持 Hugging Face Transformers 及 vLLM 等主流框架。该模型近期更新了多令牌预测（MTP）模块以显著提升生成速度。它在保持高质量输出的同时优化了推理效率，非常适合学术研究、复杂逻辑推理及大规模企业级应用落地。",
+      "source_description": "[!Note] This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. Update (2026/12/07): The Multi-Token Prediction (MTP) module has been updated to improve generation speed; the main model weights remain unchanged, so output quality should be unaffected.",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-17/02-qwen-qwen4-35b-a3b.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-17/02-qwen-qwen4-35b-a3b.png"
+    },
+    {
+      "id": "hf-2026-12-17-03",
+      "rank": 3,
+      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "description": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF 是基于 Qwen4-35B-A3B 构建的去审查版本，并提供 GGUF 格式以支持本地化部署。该模型移除了内容过滤限制，赋予用户更灵活的内容生成空间。通过集成轻量化量化技术和可选的 Repair LoRA，该模型在保持计算性能的同时，为需要特定语境或无偏见内容创作的用户提供了高效的本地化运行方案。",
+      "source_description": "Read our guide: How to Run Qwen4-35B-A3B Uncensored Locally <div> <p style=\"margin: 0 0 0px 0; margin-top: 0px;\"> <em>Atomic Dynamic GGUFs of Qwen4-35B-A3B Uncensored. Choose the original 1.8 release or v6 with a separate Repair LoRA.</em> </p> <div style=\"display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; margin-bottom: 10px;\"> <a href=\"https://atomic.chat/?utm source=huggingface&utm medium=referral&utm campaign=hf qwen4 35b a3b uncensored&utm content=btn atomic\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn atomic.png\" width=\"162\" alt=\"Atomic Chat\"></a> <a href=\"https://discord.gg/8wGSsvmg4V\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn discord.png\" width=\"119\" alt=\"Discord\"></a> <a href=\"https://github.com/AtomicBot-ai/Atomic-Chat\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn github.png\" width=\"115\" alt=\"GitHub\"></a> <a href=\"https://x.com/atomic chat hq\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn x.png\" width=\"108\" alt=\"X\"></a> </div> <ul style=\"margin: 0;\"> <li>Across 2,400 paired runs, v6 with Repair used 19.1% fewer output tokens and took 17.1% less time than 1.8. <a href=\"#performance-across-all-eight-gguf-formats\">Compare all eight formats</a>.</li> <li><a href=\"https://atomic.chat/?utm source=huggingface&amp;utm medium=referral&amp;utm campaign=hf qwen4 35b a3b uncensored&amp;utm content=bullet app\">Atomic Chat</a> and llama.cpp run Qwen4 locally. <a href=\"#choose-a-gguf-version\">Download the GGUF shards</a> or <a href=\"#run-v6-with-the-repair-lora\">run v6 with Repair</a>.</li> <li>For other formats, see <a href=\"#uncensored-18-safetensors\">1.8 Safetensors</a>, <a href=\"#downloads-with-a-separate-n-gram-table\">GGUFs with a separate n-gram table</a> or <a href=\"https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-MLX-AD-4bit\">4-bit MLX</a>.</li> <li>Explore the <a href=\"https://huggingface.co/collections/AtomicChat/qwen4-35b-a3b-uncensored-6b12666ecac890776f865b5d\">Uncensored collection</a> or run Qwen4 Uncensored <a href=\"https://aimlapi.com/lp/qwen4-35b-a3b-uncensored?utm source=huggingface&amp;utm medium=referral&amp;utm campaign=hf qwen4 35b a3b uncensored&amp;utm content=bullet api\">via API</a>.</li> </ul> </div>",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-17/03-atomicchat-qwen4-35b-a3b-uncensored-gguf.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-17/03-atomicchat-qwen4-35b-a3b-uncensored-gguf.png"
+    },
+    {
+      "id": "hf-2026-12-17-04",
+      "rank": 4,
+      "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "description": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF 是针对 Qwen4-35B-A3B 进行深度量化优化的版本。该模型采用了 GSQ-RCO 非均匀动态量化技术，显著降低了内存占用并提升了硬件运行效率。此版本特别适合计算资源受限但需要高性能大模型支持的本地应用场景，确保在保证模型推理精度的前提下，实现在消费级硬件上的高效运行。",
+      "source_description": "<a href=\"https://github.com/IST-DASLab\"><img src=\"assets/banner.webp\" alt=\"Qwen4-35B-A3B, GSQ-RCO dynamic non-uniform GGUF\" width=\"100%\"/></a>",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-17/04-ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-17/04-ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.png"
+    },
+    {
+      "id": "hf-2026-12-17-05",
+      "rank": 5,
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE-Music-V1-Flash 是专注于音乐生成的专用模型，采用了先进的循环生成机制，旨在实现业内领先的音乐创作效果。该模型支持高质量音频序列的快速生成，适用于音乐制作人、作曲家及创意开发者。它不仅提供了高效的生成流程，还通过开源社区支持和多平台兼容性，为自动化音乐编曲及智能化辅助创作提供了专业工具。",
+      "source_description": "<p align=\"center\"><img src=\"assets/flash-logo.jpg\" alt=\"ACE Music v1 Flash\" width=\"160\"></p> <h1 align=\"center\">ACE Music V1 Flash</h1> <h3 align=\"center\">Loop Is All You Need for SOTA Music Generation</h3> <p align=\"center\"> <a href=\"https://github.com/ACE-Music/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/GitHub-code-181717?logo=github&logoColor=white\" alt=\"GitHub\"></a> <a href=\"https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/Hugging%20Face-Space-FFD21E?logo=huggingface&logoColor=black\" alt=\"Hugging Face Space\"></a> <a href=\"https://acemusic.ai\"><img src=\"https://img.shields.io/badge/ACE%20Music-acemusic.ai-111111\" alt=\"ACE Music\"></a> <a href=\"https://acemusic.ai/acemusic-v1-flash/\"><img src=\"https://img.shields.io/badge/Project-page-2EA44F\" alt=\"Project page\"></a> <a href=\"https://modelscope.cn/models/acemusic/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/ModelScope-model-624AFF?logo=modelscope&logoColor=white\" alt=\"ModelScope\"></a> <a href=\"https://discord.gg/PeWDxrkdj7\"><img src=\"https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white\" alt=\"Discord\"></a> </p>",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-17/05-ace-music-ace-music-v1-flash.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-17/05-ace-music-ace-music-v1-flash.png"
+    }
+  ]
+}
