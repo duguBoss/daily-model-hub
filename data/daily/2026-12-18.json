@@ -1,0 +1,262 @@
+{
+  "recordDate": "2026-12-18",
+  "source": "https://huggingface.co/models?sort=trending",
+  "limit": 5,
+  "models": [
+    {
+      "rank": 1,
+      "recordDate": "2026-12-18",
+      "modelCard": "assets/huggingface_model_cards/2026-12-18/01-deepseek-ai-deepseek-v4-1-flash-1214.png",
+      "modelName": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "modelDescription": "DeepSeek-V4.1-Flash-1214 是由 DeepSeek 团队发布的一款高性能模型。该模型致力于提供高效的推理能力，能够满足快速响应场景下的各类自然语言处理需求。用户可将其应用于实时交互系统、内容创作及复杂逻辑分析任务，在保持高性能的同时优化计算效率，为开发者提供灵活的应用部署方案。",
+      "sourceDescription": "<!-- markdownlint-disable first-line-h1 --> <!-- markdownlint-disable html --> <!-- markdownlint-disable no-duplicate-header -->",
+      "modelUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "cardSummary": "",
+      "author": "deepseek-ai",
+      "downloads": 66827,
+      "likes": 3600,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-14T15:00:11.000Z",
+      "numParameters": 763205315794,
+      "availableInferenceProviders": [
+        {
+          "provider": "baseten",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 136,
+          "pricingOutput": 1
+        },
+        {
+          "provider": "cloudflare",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 115.5,
+          "pricingOutput": 0.6
+        },
+        {
+          "provider": "cohere",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 218,
+          "pricingOutput": 0.5
+        },
+        {
+          "provider": "deepinfra",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": true,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 95,
+          "pricingOutput": 0.294
+        },
+        {
+          "provider": "featherless-ai",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 45,
+          "pricingOutput": 0.42
+        },
+        {
+          "provider": "fireworks-ai",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": true,
+          "isModelAuthor": false,
+          "tokensPerSecond": 230,
+          "pricingOutput": 0.3
+        },
+        {
+          "provider": "parasail",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 136,
+          "pricingOutput": 0.6
+        },
+        {
+          "provider": "primeintellect",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 134,
+          "pricingOutput": 0.48
+        },
+        {
+          "provider": "reka",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 116,
+          "pricingOutput": 0.6
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "recordDate": "2026-12-18",
+      "modelCard": "assets/huggingface_model_cards/2026-12-18/02-qwen-qwen4-35b-a3b.png",
+      "modelName": "Qwen/Qwen4-35B-A3B",
+      "modelDescription": "Qwen4-35B-A3B 是通义千问系列中的一款后训练模型，采用专家混合架构，包含 35B 总参数及约 3B 激活参数。该模型兼容 Hugging Face Transformers、vLLM 及 SGLang 等主流推理框架，近期针对多Token预测模块进行了优化，显著提升了生成速度，适用于追求高吞吐量与高性能的本地部署及企业级应用场景。",
+      "sourceDescription": "[!Note] This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. Update (2026/12/07): The Multi-Token Prediction (MTP) module has been updated to improve generation speed; the main model weights remain unchanged, so output quality should be unaffected.",
+      "modelUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "cardSummary": "",
+      "author": "Qwen",
+      "downloads": 378565,
+      "likes": 10430,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-08T06:25:25.000Z",
+      "numParameters": 56823261843,
+      "availableInferenceProviders": [
+        {
+          "provider": "deepinfra",
+          "modelStatus": "live",
+          "providerId": "qwen/qwen4-35b-a3b",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": true,
+          "isModelAuthor": false,
+          "tokensPerSecond": 202,
+          "pricingOutput": 0.36
+        },
+        {
+          "provider": "featherless-ai",
+          "modelStatus": "live",
+          "providerId": "qwen/qwen4-35b-a3b",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": true,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 119,
+          "pricingOutput": 0.288
+        },
+        {
+          "provider": "primeintellect",
+          "modelStatus": "live",
+          "providerId": "qwen/qwen4-35b-a3b",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 152,
+          "pricingOutput": 0.36
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "recordDate": "2026-12-18",
+      "modelCard": "assets/huggingface_model_cards/2026-12-18/03-ace-music-ace-music-v1-flash.png",
+      "modelName": "ACE-Music/ACE-Music-V1-Flash",
+      "modelDescription": "ACE-Music-V1-Flash 是一款专注于音乐生成领域的模型，其核心设计理念是通过循环结构（Loop）实现高效、高质量的音乐创作。该模型旨在为用户提供最先进（SOTA）的自动音乐生成体验，适用于音乐制作辅助、背景音乐创作及创意内容生成等领域，帮助开发者和创作者便捷地获取高质量音频素材。",
+      "sourceDescription": "<p align=\"center\"><img src=\"assets/flash-logo.jpg\" alt=\"ACE Music v1 Flash\" width=\"160\"></p> <h1 align=\"center\">ACE Music V1 Flash</h1> <h3 align=\"center\">Loop Is All You Need for SOTA Music Generation</h3> <p align=\"center\"> <a href=\"https://github.com/ACE-Music/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/GitHub-code-181717?logo=github&logoColor=white\" alt=\"GitHub\"></a> <a href=\"https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/Hugging%20Face-Space-FFD21E?logo=huggingface&logoColor=black\" alt=\"Hugging Face Space\"></a> <a href=\"https://acemusic.ai\"><img src=\"https://img.shields.io/badge/ACE%20Music-acemusic.ai-111111\" alt=\"ACE Music\"></a> <a href=\"https://acemusic.ai/acemusic-v1-flash/\"><img src=\"https://img.shields.io/badge/Project-page-2EA44F\" alt=\"Project page\"></a> <a href=\"https://modelscope.cn/models/acemusic/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/ModelScope-model-624AFF?logo=modelscope&logoColor=white\" alt=\"ModelScope\"></a> <a href=\"https://discord.gg/PeWDxrkdj7\"><img src=\"https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white\" alt=\"Discord\"></a> </p>",
+      "modelUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "cardSummary": "",
+      "author": "ACE-Music",
+      "downloads": 9008,
+      "likes": 1090,
+      "pipelineTag": "text-to-audio",
+      "lastModified": "2026-12-12T09:15:05.000Z",
+      "numParameters": null,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 4,
+      "recordDate": "2026-12-18",
+      "modelCard": "assets/huggingface_model_cards/2026-12-18/04-mistralai-nemochonk-nano-95b-a7b-preview.png",
+      "modelName": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "modelDescription": "NemoChonk-Nano-95B-A7B-Preview 是 Mistral AI 推出的 NemoChonk 系列成员，属于专家混合架构模型。其总参数量为 95.2B，但仅需 6.7B 激活参数，因此能在单张 GPU 上高效运行。该模型在保持前沿模型性能表现的同时，大幅降低了计算资源需求，非常适合资源受限环境下进行高性能 AI 应用开发与推理部署。",
+      "sourceDescription": "Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.",
+      "modelUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "cardSummary": "",
+      "author": "mistralai",
+      "downloads": 0,
+      "likes": 805,
+      "pipelineTag": "",
+      "lastModified": "2026-12-17T22:03:08.000Z",
+      "numParameters": null,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 5,
+      "recordDate": "2026-12-18",
+      "modelCard": "assets/huggingface_model_cards/2026-12-18/05-atomicchat-qwen4-35b-a3b-uncensored-gguf.png",
+      "modelName": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "modelDescription": "AtomicChat 发布的 Qwen4-35B-A3B-Uncensored-GGUF 是针对 Qwen4 模型架构的本地化去限制版本。该模型提供 GGUF 格式及配套的 Repair LoRA，通过优化输出效率与推理时间，支持在本地设备上通过 llama.cpp 等工具运行。该版本移除了特定限制，适用于对输出内容有特殊要求的本地化研究及个人助理构建场景。",
+      "sourceDescription": "Read our guide: How to Run Qwen4-35B-A3B Uncensored Locally <div> <p style=\"margin: 0 0 0px 0; margin-top: 0px;\"> <em>Atomic Dynamic GGUFs of Qwen4-35B-A3B Uncensored. Choose the original 1.8 release or v6 with a separate Repair LoRA.</em> </p> <div style=\"display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; margin-bottom: 10px;\"> <a href=\"https://atomic.chat/?utm source=huggingface&utm medium=referral&utm campaign=hf qwen4 35b a3b uncensored&utm content=btn atomic\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn atomic.png\" width=\"162\" alt=\"Atomic Chat\"></a> <a href=\"https://discord.gg/8wGSsvmg4V\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn discord.png\" width=\"119\" alt=\"Discord\"></a> <a href=\"https://github.com/AtomicBot-ai/Atomic-Chat\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn github.png\" width=\"115\" alt=\"GitHub\"></a> <a href=\"https://x.com/atomic chat hq\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn x.png\" width=\"108\" alt=\"X\"></a> </div> <ul style=\"margin: 0;\"> <li>Across 2,400 paired runs, v6 with Repair used 19.1% fewer output tokens and took 17.1% less time than 1.8. <a href=\"#performance-across-all-eight-gguf-formats\">Compare all eight formats</a>.</li> <li><a href=\"https://atomic.chat/?utm source=huggingface&amp;utm medium=referral&amp;utm campaign=hf qwen4 35b a3b uncensored&amp;utm content=bullet app\">Atomic Chat</a> and llama.cpp run Qwen4 locally. <a href=\"#choose-a-gguf-version\">Download the GGUF shards</a> or <a href=\"#run-v6-with-the-repair-lora\">run v6 with Repair</a>.</li> <li>For other formats, see <a href=\"#uncensored-18-safetensors\">1.8 Safetensors</a>, <a href=\"#downloads-with-a-separate-n-gram-table\">GGUFs with a separate n-gram table</a> or <a href=\"https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-MLX-AD-4bit\">4-bit MLX</a>.</li> <li>Explore the <a href=\"https://huggingface.co/collections/AtomicChat/qwen4-35b-a3b-uncensored-6b12666ecac890776f865b5d\">Uncensored collection</a> or <a href=\"https://aimlapi.com/lp/qwen4-35b-a3b-uncensored?utm source=huggingface&amp;utm medium=referral&amp;utm campaign=hf qwen4 35b a3b uncensored&amp;utm content=bullet api\">try Qwen4 Uncensored via API for free</a>.</li> </ul> </div>",
+      "modelUrl": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cardSummary": "",
+      "author": "AtomicChat",
+      "downloads": 13846172,
+      "likes": 4217,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-17T08:11:56.000Z",
+      "numParameters": 26817024,
+      "availableInferenceProviders": []
+    }
+  ]
+}
