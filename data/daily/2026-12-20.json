@@ -1,20 +1,20 @@
 {
-  "recordDate": "2026-12-19",
+  "recordDate": "2026-12-20",
   "source": "https://huggingface.co/models?sort=trending",
   "limit": 5,
   "models": [
     {
       "rank": 1,
-      "recordDate": "2026-12-19",
-      "modelCard": "assets/huggingface_model_cards/2026-12-19/01-deepseek-ai-deepseek-v4-1-flash-1214.png",
+      "recordDate": "2026-12-20",
+      "modelCard": "assets/huggingface_model_cards/2026-12-20/01-deepseek-ai-deepseek-v4-1-flash-1214.png",
       "modelName": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "modelDescription": "DeepSeek-V4.1-Flash-1214 是 DeepSeek 推出的轻量化高性能大语言模型版本。该模型专为高并发、低延迟的实时交互场景设计，在保持模型核心语义理解与逻辑推理能力的同时，大幅提升了响应速度，适用于需要快速生成内容的各类AI应用开发。",
+      "modelDescription": "DeepSeek-V4.1-Flash-1214 是由深度求索开发的轻量化大语言模型版本。该模型旨在通过优化的推理性能，在保持核心任务表现的同时，为开发者提供更高效、响应速度更快的交互体验，适用于对实时响应和高并发处理有较高要求的各种自然语言处理场景。",
       "sourceDescription": "<!-- markdownlint-disable first-line-h1 --> <!-- markdownlint-disable html --> <!-- markdownlint-disable no-duplicate-header -->",
       "modelUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "cardSummary": "",
       "author": "deepseek-ai",
-      "downloads": 90338,
-      "likes": 3821,
+      "downloads": 110420,
+      "likes": 4072,
       "pipelineTag": "image-text-to-text",
       "lastModified": "2026-12-14T15:00:11.000Z",
       "numParameters": 763205315794,
@@ -28,9 +28,9 @@
             "toolCalling": true
           },
           "isCheapestPricingOutput": false,
-          "isFastestThroughput": false,
+          "isFastestThroughput": true,
           "isModelAuthor": false,
-          "tokensPerSecond": 203,
+          "tokensPerSecond": 230,
           "pricingOutput": 1
         },
         {
@@ -44,7 +44,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 124,
+          "tokensPerSecond": 123,
           "pricingOutput": 0.3
         },
         {
@@ -56,9 +56,9 @@
             "toolCalling": true
           },
           "isCheapestPricingOutput": false,
-          "isFastestThroughput": true,
+          "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 223,
+          "tokensPerSecond": 198,
           "pricingOutput": 0.5
         },
         {
@@ -72,7 +72,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 204,
+          "tokensPerSecond": 225,
           "pricingOutput": 0.6
         },
         {
@@ -86,8 +86,22 @@
           "isCheapestPricingOutput": true,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 74,
+          "tokensPerSecond": 63,
           "pricingOutput": 0.294
+        },
+        {
+          "provider": "digitalocean",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 224,
+          "pricingOutput": 0.6
         },
         {
           "provider": "featherless-ai",
@@ -100,7 +114,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 48,
+          "tokensPerSecond": 32,
           "pricingOutput": 0.42
         },
         {
@@ -114,7 +128,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 183,
+          "tokensPerSecond": 203,
           "pricingOutput": 0.3
         },
         {
@@ -128,8 +142,22 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 170,
+          "tokensPerSecond": 110,
           "pricingOutput": 0.6
+        },
+        {
+          "provider": "perplexity",
+          "modelStatus": "live",
+          "providerId": "deepseek/deepseek-v4.1-flash-1214",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 181,
+          "pricingOutput": 0.42
         },
         {
           "provider": "primeintellect",
@@ -142,7 +170,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 149,
+          "tokensPerSecond": 163,
           "pricingOutput": 0.48
         },
         {
@@ -156,23 +184,23 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 126,
+          "tokensPerSecond": 162,
           "pricingOutput": 0.6
         }
       ]
     },
     {
       "rank": 2,
-      "recordDate": "2026-12-19",
-      "modelCard": "assets/huggingface_model_cards/2026-12-19/02-mistralai-nemochonk-nano-95b-a7b-preview.png",
+      "recordDate": "2026-12-20",
+      "modelCard": "assets/huggingface_model_cards/2026-12-20/02-mistralai-nemochonk-nano-95b-a7b-preview.png",
       "modelName": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "modelDescription": "Mistral NemoChonk-Nano-95B-A7B 是一款采用混合专家架构（MoE）的高性能模型，包含95.2B参数但仅激活6.7B参数。这种设计使其具备前沿模型性能的同时，能在单张GPU上实现高效运行，显著降低了部署硬件门槛，是资源受限环境下进行复杂推理的理想选择。",
+      "modelDescription": "NemoChonk-Nano-95B-A7B-Preview 是 Mistral AI 旗下 NemoChonk 系列的预览版模型。它采用混合专家模型架构，总参数量为 95.2B，但在推理时仅激活 6.7B 参数，实现了优秀的性能与计算效率平衡，支持在单张 GPU 上高效部署，适合资源受限的生产环境。",
       "sourceDescription": "Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.",
       "modelUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "cardSummary": "",
       "author": "mistralai",
-      "downloads": 6081,
-      "likes": 1473,
+      "downloads": 15516,
+      "likes": 1752,
       "pipelineTag": "image-text-to-text",
       "lastModified": "2026-12-18T17:04:27.000Z",
       "numParameters": null,
@@ -188,23 +216,23 @@
           "isCheapestPricingOutput": true,
           "isFastestThroughput": true,
           "isModelAuthor": true,
-          "tokensPerSecond": 226,
+          "tokensPerSecond": 183,
           "pricingOutput": 0.15
         }
       ]
     },
     {
       "rank": 3,
-      "recordDate": "2026-12-19",
-      "modelCard": "assets/huggingface_model_cards/2026-12-19/03-qwen-qwen4-35b-a3b.png",
+      "recordDate": "2026-12-20",
+      "modelCard": "assets/huggingface_model_cards/2026-12-20/03-qwen-qwen4-35b-a3b.png",
       "modelName": "Qwen/Qwen4-35B-A3B",
-      "modelDescription": "Qwen4-35B-A3B 是通义千问系列的大语言模型，采用高效的参数架构设计。该版本集成了多 Token 预测（MTP）模块，进一步优化了生成速度。它兼容主流深度学习推理框架如 vLLM 和 SGLang，适合需要平衡高质量文本处理与高效率推理的企业级应用。",
+      "modelDescription": "Qwen4-35B-A3B 是通义千问系列的大型语言模型，提供 Hugging Face 等多种主流框架适配支持。近期更新了多令牌预测模块，显著提升了推理生成速度，同时保持了原有模型的输出质量。该模型定位为高性能基础模型，适用于各类复杂的文本生成、代码编写与知识问答任务。",
       "sourceDescription": "[!Note] This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. Update (2026/12/07): The Multi-Token Prediction (MTP) module has been updated to improve generation speed; the main model weights remain unchanged, so output quality should be unaffected.",
       "modelUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "cardSummary": "",
       "author": "Qwen",
-      "downloads": 403520,
-      "likes": 10588,
+      "downloads": 423983,
+      "likes": 10742,
       "pipelineTag": "image-text-to-text",
       "lastModified": "2026-12-08T06:25:25.000Z",
       "numParameters": 56823261843,
@@ -218,9 +246,9 @@
             "toolCalling": false
           },
           "isCheapestPricingOutput": false,
-          "isFastestThroughput": true,
+          "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 238,
+          "tokensPerSecond": 231,
           "pricingOutput": 0.36
         },
         {
@@ -232,9 +260,9 @@
             "toolCalling": true
           },
           "isCheapestPricingOutput": false,
-          "isFastestThroughput": false,
+          "isFastestThroughput": true,
           "isModelAuthor": false,
-          "tokensPerSecond": 170,
+          "tokensPerSecond": 248,
           "pricingOutput": 0.36
         },
         {
@@ -248,7 +276,7 @@
           "isCheapestPricingOutput": true,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 122,
+          "tokensPerSecond": 99,
           "pricingOutput": 0.27
         },
         {
@@ -262,44 +290,74 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 109,
+          "tokensPerSecond": 138,
           "pricingOutput": 0.36
         }
       ]
     },
     {
       "rank": 4,
-      "recordDate": "2026-12-19",
-      "modelCard": "assets/huggingface_model_cards/2026-12-19/04-ace-music-ace-music-v1-flash.png",
-      "modelName": "ACE-Music/ACE-Music-V1-Flash",
-      "modelDescription": "ACE-Music-V1-Flash 是一款专注于音乐生成领域的 AI 模型，其设计核心为循环处理机制。该模型旨在实现行业领先的音乐创作效果，能够支持快速的音频合成任务。适用于对音乐生成质量和响应效率有较高要求的创意工作者及音频类 AI 产品开发者。",
-      "sourceDescription": "<p align=\"center\"><img src=\"assets/flash-logo.jpg\" alt=\"ACE Music v1 Flash\" width=\"160\"></p> <h1 align=\"center\">ACE Music V1 Flash</h1> <h3 align=\"center\">Loop Is All You Need for SOTA Music Generation</h3> <p align=\"center\"> <a href=\"https://github.com/ACE-Music/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/GitHub-code-181717?logo=github&logoColor=white\" alt=\"GitHub\"></a> <a href=\"https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/Hugging%20Face-Space-FFD21E?logo=huggingface&logoColor=black\" alt=\"Hugging Face Space\"></a> <a href=\"https://acemusic.ai\"><img src=\"https://img.shields.io/badge/ACE%20Music-acemusic.ai-111111\" alt=\"ACE Music\"></a> <a href=\"https://acemusic.ai/acemusic-v1-flash/\"><img src=\"https://img.shields.io/badge/Project-page-2EA44F\" alt=\"Project page\"></a> <a href=\"https://modelscope.cn/models/acemusic/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/ModelScope-model-624AFF?logo=modelscope&logoColor=white\" alt=\"ModelScope\"></a> <a href=\"https://discord.gg/PeWDxrkdj7\"><img src=\"https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white\" alt=\"Discord\"></a> </p>",
-      "modelUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "recordDate": "2026-12-20",
+      "modelCard": "assets/huggingface_model_cards/2026-12-20/04-meta-models-muse-glimmer-1-5-30b.png",
+      "modelName": "meta-models/Muse-Glimmer-1.5-30B",
+      "modelDescription": "Muse-Glimmer-1.5-30B 属于 Muse Glimmer 1.5 模型系列，以 BF16 全精度格式发布。作为该系列的核心中等规模模型，它具备较强的通用推理与生成能力。该模型旨在通过精细的参数设计，在保证模型输出稳定性与精度的前提下，为多种中等规模的工业级应用场景提供稳定支持。",
+      "sourceDescription": "This repository: Muse-Glimmer-1.5-30B. Full-precision BF16 weights. All variants are in the Muse Glimmer 1.5 collection.",
+      "modelUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "cardSummary": "",
-      "author": "ACE-Music",
-      "downloads": 9944,
-      "likes": 1147,
-      "pipelineTag": "text-to-audio",
-      "lastModified": "2026-12-12T09:15:05.000Z",
-      "numParameters": null,
-      "availableInferenceProviders": []
+      "author": "meta-models",
+      "downloads": 4645,
+      "likes": 778,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-18T21:19:44.000Z",
+      "numParameters": 29776626688,
+      "availableInferenceProviders": [
+        {
+          "provider": "deepinfra",
+          "modelStatus": "live",
+          "providerId": "meta/muse-glimmer-1.5",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": true,
+          "isFastestThroughput": true,
+          "isModelAuthor": false,
+          "tokensPerSecond": 29,
+          "pricingOutput": 1.2
+        }
+      ]
     },
     {
       "rank": 5,
-      "recordDate": "2026-12-19",
-      "modelCard": "assets/huggingface_model_cards/2026-12-19/05-atomicchat-qwen4-35b-a3b-uncensored-gguf.png",
-      "modelName": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "modelDescription": "该模型为 Qwen4-35B-A3B 的无审查（Uncensored）版本，并提供了多种 GGUF 格式供本地化部署使用。其移除了原模型的输出限制，特别适合需要不受预设安全偏见约束、进行深度对话或自由创作的特定领域用户，并支持通过 LoRA 插件进行进一步微调。",
-      "sourceDescription": "Read our guide: How to Run Qwen4-35B-A3B Uncensored Locally <div> <p style=\"margin: 0 0 0px 0; margin-top: 0px;\"> <em>Atomic Dynamic GGUFs of Qwen4-35B-A3B Uncensored. Choose the original 1.8 release or v6 with a separate Repair LoRA.</em> </p> <div style=\"display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; margin-bottom: 10px;\"> <a href=\"https://atomic.chat/?utm source=huggingface&utm medium=referral&utm campaign=hf qwen4 35b a3b uncensored&utm content=btn atomic\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn atomic.png\" width=\"162\" alt=\"Atomic Chat\"></a> <a href=\"https://discord.gg/8wGSsvmg4V\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn discord.png\" width=\"119\" alt=\"Discord\"></a> <a href=\"https://github.com/AtomicBot-ai/Atomic-Chat\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn github.png\" width=\"115\" alt=\"GitHub\"></a> <a href=\"https://x.com/atomic chat hq\"><img src=\"https://huggingface.co/AtomicChat/Qwen3.8-27B-GGUF/resolve/main/btn x.png\" width=\"108\" alt=\"X\"></a> </div> <ul style=\"margin: 0;\"> <li>Across 2,400 paired runs, v6 with Repair used 19.1% fewer output tokens and took 17.1% less time than 1.8. <a href=\"#performance-across-all-eight-gguf-formats\">Compare all eight formats</a>.</li> <li><a href=\"https://atomic.chat/?utm source=huggingface&amp;utm medium=referral&amp;utm campaign=hf qwen4 35b a3b uncensored&amp;utm content=bullet app\">Atomic Chat</a> and llama.cpp run Qwen4 locally. <a href=\"#choose-a-gguf-version\">Download the GGUF shards</a> or <a href=\"#run-v6-with-the-repair-lora\">run v6 with Repair</a>.</li> <li>For other formats, see <a href=\"#uncensored-18-safetensors\">1.8 Safetensors</a>, <a href=\"#downloads-with-a-separate-n-gram-table\">GGUFs with a separate n-gram table</a> or <a href=\"https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-MLX-AD-4bit\">4-bit MLX</a>.</li> <li>Explore the <a href=\"https://huggingface.co/collections/AtomicChat/qwen4-35b-a3b-uncensored-6b12666ecac890776f865b5d\">Uncensored collection</a> or <a href=\"https://aimlapi.com/lp/qwen4-35b-a3b-uncensored?utm source=huggingface&amp;utm medium=referral&amp;utm campaign=hf qwen4 35b a3b uncensored&amp;utm content=bullet api\">try Qwen4 Uncensored via API for free</a>.</li> </ul> </div>",
-      "modelUrl": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "recordDate": "2026-12-20",
+      "modelCard": "assets/huggingface_model_cards/2026-12-20/05-mistralai-nemochonk-flash-422b-a24b-preview.png",
+      "modelName": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "modelDescription": "NemoChonk-Flash-422B-A24B-Preview 是一款高性能混合专家模型，总参数量达 422.1B，推理激活仅 24.1B。它在智能水平、推理速度和运行成本间取得了极佳平衡，尤其在智能体构建与代码生成任务中表现出色，是面向生产环境优化的前沿开源模型选择。",
+      "sourceDescription": "Mistral 5 Flash Preview, part of the NemoChonk family, delivers the best balance of frontier intelligence, speed, and cost for production AI workloads. It matches the frontier performance of other open-source frontier models, with particular strength in agentic and coding workloads. Its mixture-of-experts architecture packs 422.1B total parameters and 24.1B active parameters into a smaller total parameter count than comparable open-weight frontier models.",
+      "modelUrl": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "cardSummary": "",
-      "author": "AtomicChat",
-      "downloads": 14535156,
-      "likes": 4265,
+      "author": "mistralai",
+      "downloads": 4434,
+      "likes": 648,
       "pipelineTag": "image-text-to-text",
-      "lastModified": "2026-12-17T08:11:56.000Z",
-      "numParameters": 26817024,
-      "availableInferenceProviders": []
+      "lastModified": "2026-12-18T17:04:41.000Z",
+      "numParameters": null,
+      "availableInferenceProviders": [
+        {
+          "provider": "mistral",
+          "modelStatus": "live",
+          "providerId": "mistralai/mistral-5-flash",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": true,
+          "isFastestThroughput": true,
+          "isModelAuthor": true,
+          "tokensPerSecond": 131,
+          "pricingOutput": 0.3
+        }
+      ]
     }
   ]
 }
