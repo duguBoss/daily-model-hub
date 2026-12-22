@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-22",
+  "title": "🔥Nemochonk重磅发布是一款采用专能力再升级",
+  "covers": [
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-22/01-mistralai-nemochonk-nano-95b-a7b-preview.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-22/02-deepseek-ai-deepseek-v4-1-flash-1214.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-22/03-meta-models-muse-glimmer-1-5-30b.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-22/04-qwen-qwen4-35b-a3b.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-22/05-mistralai-nemochonk-flash-422b-a24b-preview.png"
+  ],
+  "songs": [
+    {
+      "name": "NemoChonk-Nano-95B-A7B-Preview",
+      "artist": "mistralai"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "artist": "deepseek-ai"
+    },
+    {
+      "name": "Muse-Glimmer-1.5-30B",
+      "artist": "meta-models"
+    },
+    {
+      "name": "Qwen4-35B-A3B",
+      "artist": "Qwen"
+    },
+    {
+      "name": "NemoChonk-Flash-422B-A24B-Preview",
+      "artist": "mistralai"
+    }
+  ],
+  "weixin_html": "<section data-side-margin=\"0\" style=\"margin:0;padding:0;width:100%;box-sizing:border-box;background-color:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.75;color:#1f2937;overflow:hidden;\"><section style=\"margin:0;padding:0;width:100%;\"><img src=\"https://mmbiz.qpic.cn/mmbiz_gif/xm1dT1jCe8lIO3P2oFVtd1x040PKGCRPN033gUTrHQQz0Licdqug5X1QgUPQBRCicoTqdYMrpgk7etibXLkK9rwcg/0?wx_fmt=gif&amp;from=appmsg\" alt=\"关注提示\" style=\"display:block;width:100%;height:auto;border:0;\" /></section><section style=\"margin:0;padding:24px 0 8px;background:linear-gradient(180deg,#fff8f1 0%,#ffffff 100%);\"><section style=\"margin:0;padding:0 16px 20px;\"><p style=\"margin:0 0 10px;font-size:12px;line-height:1.4;color:#f97316;letter-spacing:0.08em;font-weight:700;text-transform:uppercase;\">Daily Model Hub</p><h1 style=\"margin:0;font-size:22px;line-height:1.4;color:#111827;font-weight:800;\">每日精选HuggingFace热门模型</h1><p style=\"margin:12px 0 0;font-size:13px;line-height:1.6;color:#6b7280;\">2026-12-22 · Hugging Face 热门模型速览</p></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#1 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-22/01-mistralai-nemochonk-nano-95b-a7b-preview.png\" alt=\"mistralai/NemoChonk-Nano-95B-A7B-Preview\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">mistralai/NemoChonk-Nano-95B-A7B-Preview</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Mistral NemoChonk-Nano-95B-A7B-Preview 是一款采用专家混合架构的开源模型，总参数量为 95.2B，激活参数仅为 6.7B。该模型在保持前沿性能的同时，大幅降低了计算资源需求，能够高效运行在单张 GPU 上，适用于资源受限的部署场景。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#2 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-22/02-deepseek-ai-deepseek-v4-1-flash-1214.png\" alt=\"deepseek-ai/DeepSeek-V4.1-Flash-1214\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">deepseek-ai/DeepSeek-V4.1-Flash-1214</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">DeepSeek-V4.1-Flash-1214 是 DeepSeek 推出的轻量级高速模型，旨在提供快速的响应能力和高效的推理表现。目前相关模型信息有限，该模型主要定位于生产环境中对处理速度有较高要求、需要兼顾成本与性能的 AI 应用开发与部署。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#3 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-22/03-meta-models-muse-glimmer-1-5-30b.png\" alt=\"meta-models/Muse-Glimmer-1.5-30B\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">meta-models/Muse-Glimmer-1.5-30B</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Muse-Glimmer-1.5-30B 是 Meta Muse Glimmer 系列中的高性能模型，提供 BF16 全精度权重。该模型拥有 300 亿参数，专注于在复杂任务中提供稳定的生成能力，适合需要较高语义理解与文本生成精度，且对硬件算力有一定要求的专业开发环境。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#4 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-22/04-qwen-qwen4-35b-a3b.png\" alt=\"Qwen/Qwen4-35B-A3B\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">Qwen/Qwen4-35B-A3B</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Qwen4-35B-A3B 是通义千问系列的专家混合模型，采用 35B 总参数及 3B 激活参数设计。模型支持多种主流推理框架（如 vLLM、SGLang 等），并集成了多令牌预测（MTP）模块以提升生成速度，适用于通用人工智能任务及对吞吐量有高要求的生产部署。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#5 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-22/05-mistralai-nemochonk-flash-422b-a24b-preview.png\" alt=\"mistralai/NemoChonk-Flash-422B-A24B-Preview\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">mistralai/NemoChonk-Flash-422B-A24B-Preview</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Mistral NemoChonk-Flash-422B-A24B-Preview 是一款高性能专家混合模型，总参数量 422.1B，激活参数 24.1B。该模型在智能水平、推理速度和运行成本之间实现了平衡，特别擅长处理智能体任务与编程任务，适合追求高生产效率与前沿性能的工业级场景。</p></section></section></section><section style=\"margin:0;padding:0;width:100%;\"><img src=\"https://mmbiz.qpic.cn/mmbiz_gif/qHfXxy1pes1eXWicJWxHTLGxL323Gh029A2JkOLQP3EibEUYlkLeB2vgvuhnUoyqoPg1etjxySFodeOgR45dHqS2s2kZ8KyjA65MCPMPbBBGo/0?wx_fmt=gif\" alt=\"底部引导\" style=\"display:block;width:100%;height:auto;border:0;\" /></section></section>",
+  "generation": {
+    "ai_enabled": true,
+    "ai_success": true,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite-preview",
+    "error": "",
+    "fallback_used": false,
+    "model_count": 5,
+    "generated_at": "2026-12-22T03:05:15.603547"
+  },
+  "source_top_urls": [
+    "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+  ],
+  "new_urls": [
+    "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+  ],
+  "models": [
+    {
+      "id": "hf-2026-12-22-01",
+      "rank": 1,
+      "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "description": "Mistral NemoChonk-Nano-95B-A7B-Preview 是一款采用专家混合架构的开源模型，总参数量为 95.2B，激活参数仅为 6.7B。该模型在保持前沿性能的同时，大幅降低了计算资源需求，能够高效运行在单张 GPU 上，适用于资源受限的部署场景。",
+      "source_description": "Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-22/01-mistralai-nemochonk-nano-95b-a7b-preview.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-22/01-mistralai-nemochonk-nano-95b-a7b-preview.png"
+    },
+    {
+      "id": "hf-2026-12-22-02",
+      "rank": 2,
+      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "description": "DeepSeek-V4.1-Flash-1214 是 DeepSeek 推出的轻量级高速模型，旨在提供快速的响应能力和高效的推理表现。目前相关模型信息有限，该模型主要定位于生产环境中对处理速度有较高要求、需要兼顾成本与性能的 AI 应用开发与部署。",
+      "source_description": "<!-- markdownlint-disable first-line-h1 --> <!-- markdownlint-disable html --> <!-- markdownlint-disable no-duplicate-header -->",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-22/02-deepseek-ai-deepseek-v4-1-flash-1214.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-22/02-deepseek-ai-deepseek-v4-1-flash-1214.png"
+    },
+    {
+      "id": "hf-2026-12-22-03",
+      "rank": 3,
+      "name": "meta-models/Muse-Glimmer-1.5-30B",
+      "description": "Muse-Glimmer-1.5-30B 是 Meta Muse Glimmer 系列中的高性能模型，提供 BF16 全精度权重。该模型拥有 300 亿参数，专注于在复杂任务中提供稳定的生成能力，适合需要较高语义理解与文本生成精度，且对硬件算力有一定要求的专业开发环境。",
+      "source_description": "This repository: Muse-Glimmer-1.5-30B. Full-precision BF16 weights. All variants are in the Muse Glimmer 1.5 collection.",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-22/03-meta-models-muse-glimmer-1-5-30b.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-22/03-meta-models-muse-glimmer-1-5-30b.png"
+    },
+    {
+      "id": "hf-2026-12-22-04",
+      "rank": 4,
+      "name": "Qwen/Qwen4-35B-A3B",
+      "description": "Qwen4-35B-A3B 是通义千问系列的专家混合模型，采用 35B 总参数及 3B 激活参数设计。模型支持多种主流推理框架（如 vLLM、SGLang 等），并集成了多令牌预测（MTP）模块以提升生成速度，适用于通用人工智能任务及对吞吐量有高要求的生产部署。",
+      "source_description": "[!Note] This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. Update (2026/12/07): The Multi-Token Prediction (MTP) module has been updated to improve generation speed; the main model weights remain unchanged, so output quality should be unaffected.",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-22/04-qwen-qwen4-35b-a3b.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-22/04-qwen-qwen4-35b-a3b.png"
+    },
+    {
+      "id": "hf-2026-12-22-05",
+      "rank": 5,
+      "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "description": "Mistral NemoChonk-Flash-422B-A24B-Preview 是一款高性能专家混合模型，总参数量 422.1B，激活参数 24.1B。该模型在智能水平、推理速度和运行成本之间实现了平衡，特别擅长处理智能体任务与编程任务，适合追求高生产效率与前沿性能的工业级场景。",
+      "source_description": "Mistral 5 Flash Preview, part of the NemoChonk family, delivers the best balance of frontier intelligence, speed, and cost for production AI workloads. It matches the frontier performance of other open-source frontier models, with particular strength in agentic and coding workloads. Its mixture-of-experts architecture packs 422.1B total parameters and 24.1B active parameters into a smaller total parameter count than comparable open-weight frontier models.",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-22/05-mistralai-nemochonk-flash-422b-a24b-preview.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-22/05-mistralai-nemochonk-flash-422b-a24b-preview.png"
+    }
+  ]
+}
