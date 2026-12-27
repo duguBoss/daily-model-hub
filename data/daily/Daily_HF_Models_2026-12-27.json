@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-27",
+  "title": "🔥Muse1.5重磅发布是系列中的一能力再升级",
+  "covers": [
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-27/01-meta-models-muse-glimmer-1-5-30b.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-27/02-zai-org-glm-5-4.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-27/03-mistralai-nemochonk-nano-95b-a7b-preview.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-27/04-qwen-qwen4-35b-a3b.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-27/05-deepseek-ai-deepseek-v4-1-flash-1214.png"
+  ],
+  "songs": [
+    {
+      "name": "Muse-Glimmer-1.5-30B",
+      "artist": "meta-models"
+    },
+    {
+      "name": "GLM-5.4",
+      "artist": "zai-org"
+    },
+    {
+      "name": "NemoChonk-Nano-95B-A7B-Preview",
+      "artist": "mistralai"
+    },
+    {
+      "name": "Qwen4-35B-A3B",
+      "artist": "Qwen"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "artist": "deepseek-ai"
+    }
+  ],
+  "weixin_html": "<section data-side-margin=\"0\" style=\"margin:0;padding:0;width:100%;box-sizing:border-box;background-color:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.75;color:#1f2937;overflow:hidden;\"><section style=\"margin:0;padding:0;width:100%;\"><img src=\"https://mmbiz.qpic.cn/mmbiz_gif/xm1dT1jCe8lIO3P2oFVtd1x040PKGCRPN033gUTrHQQz0Licdqug5X1QgUPQBRCicoTqdYMrpgk7etibXLkK9rwcg/0?wx_fmt=gif&amp;from=appmsg\" alt=\"关注提示\" style=\"display:block;width:100%;height:auto;border:0;\" /></section><section style=\"margin:0;padding:24px 0 8px;background:linear-gradient(180deg,#fff8f1 0%,#ffffff 100%);\"><section style=\"margin:0;padding:0 16px 20px;\"><p style=\"margin:0 0 10px;font-size:12px;line-height:1.4;color:#f97316;letter-spacing:0.08em;font-weight:700;text-transform:uppercase;\">Daily Model Hub</p><h1 style=\"margin:0;font-size:22px;line-height:1.4;color:#111827;font-weight:800;\">每日精选HuggingFace热门模型</h1><p style=\"margin:12px 0 0;font-size:13px;line-height:1.6;color:#6b7280;\">2026-12-27 · Hugging Face 热门模型速览</p></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#1 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-27/01-meta-models-muse-glimmer-1-5-30b.png\" alt=\"meta-models/Muse-Glimmer-1.5-30B\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">meta-models/Muse-Glimmer-1.5-30B</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Muse-Glimmer-1.5-30B 是 Muse Glimmer 1.5 系列中的一款中等规模模型，提供完整的 BF16 精度权重。该模型定位于高性能通用语言处理，适用于需要平衡算力消耗与输出质量的自然语言生成任务，开发者可通过 Hugging Face 生态进行部署和微调。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#2 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-27/02-zai-org-glm-5-4.png\" alt=\"zai-org/GLM-5.4\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">zai-org/GLM-5.4</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">GLM-5.4 是由 ZAI 组织推出的最新一代大语言模型，具备较强的上下文处理能力和通用推理性能。该模型通过 API 平台对外提供服务，并配套有详细的技术报告，旨在为企业及开发者提供高可靠的生成式人工智能解决方案，支持多样化的应用场景。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#3 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-27/03-mistralai-nemochonk-nano-95b-a7b-preview.png\" alt=\"mistralai/NemoChonk-Nano-95B-A7B-Preview\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">mistralai/NemoChonk-Nano-95B-A7B-Preview</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">NemoChonk-Nano-95B-A7B-Preview 是 Mistral 系列的一款专家混合模型（MoE），拥有 952 亿总参数及 67 亿活跃参数。得益于其高效的结构设计，该模型能够在单张 GPU 上高效部署，在保持前沿性能的同时显著降低了推理资源门槛。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#4 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-27/04-qwen-qwen4-35b-a3b.png\" alt=\"Qwen/Qwen4-35B-A3B\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">Qwen/Qwen4-35B-A3B</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Qwen4-35B-A3B 是通义千问系列的一款高性能模型，采用多令牌预测（MTP）模块以优化生成速度。该模型与主流推理框架如 vLLM、SGLang 等高度兼容，支持快速集成，适用于大规模生产环境中的长文本生成、复杂逻辑推理及各类下游 NLP 任务。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#5 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-27/05-deepseek-ai-deepseek-v4-1-flash-1214.png\" alt=\"deepseek-ai/DeepSeek-V4.1-Flash-1214\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">deepseek-ai/DeepSeek-V4.1-Flash-1214</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">DeepSeek-V4.1-Flash-1214 是 DeepSeek 推出的轻量级高速模型版本，专为追求低延迟和高并发的应用场景设计。该模型通过精简架构在保持高性能的基础上提升了推理速度，非常适合实时对话系统、自动化代码生成及其他对响应时间敏感的交互任务。</p></section></section></section><section style=\"margin:0;padding:0;width:100%;\"><img src=\"https://mmbiz.qpic.cn/mmbiz_gif/qHfXxy1pes1eXWicJWxHTLGxL323Gh029A2JkOLQP3EibEUYlkLeB2vgvuhnUoyqoPg1etjxySFodeOgR45dHqS2s2kZ8KyjA65MCPMPbBBGo/0?wx_fmt=gif\" alt=\"底部引导\" style=\"display:block;width:100%;height:auto;border:0;\" /></section></section>",
+  "generation": {
+    "ai_enabled": true,
+    "ai_success": true,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite-preview",
+    "error": "",
+    "fallback_used": false,
+    "model_count": 5,
+    "generated_at": "2026-12-27T01:15:04.569490"
+  },
+  "source_top_urls": [
+    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "https://huggingface.co/zai-org/GLM-5.4",
+    "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  ],
+  "new_urls": [
+    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "https://huggingface.co/zai-org/GLM-5.4",
+    "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  ],
+  "models": [
+    {
+      "id": "hf-2026-12-27-01",
+      "rank": 1,
+      "name": "meta-models/Muse-Glimmer-1.5-30B",
+      "description": "Muse-Glimmer-1.5-30B 是 Muse Glimmer 1.5 系列中的一款中等规模模型，提供完整的 BF16 精度权重。该模型定位于高性能通用语言处理，适用于需要平衡算力消耗与输出质量的自然语言生成任务，开发者可通过 Hugging Face 生态进行部署和微调。",
+      "source_description": "This repository: Muse-Glimmer-1.5-30B. Full-precision BF16 weights. All variants are in the Muse Glimmer 1.5 collection.",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-27/01-meta-models-muse-glimmer-1-5-30b.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-27/01-meta-models-muse-glimmer-1-5-30b.png"
+    },
+    {
+      "id": "hf-2026-12-27-02",
+      "rank": 2,
+      "name": "zai-org/GLM-5.4",
+      "description": "GLM-5.4 是由 ZAI 组织推出的最新一代大语言模型，具备较强的上下文处理能力和通用推理性能。该模型通过 API 平台对外提供服务，并配套有详细的技术报告，旨在为企业及开发者提供高可靠的生成式人工智能解决方案，支持多样化的应用场景。",
+      "source_description": "<div align=\"center\"> <img src=https://raw.githubusercontent.com/zai-org/GLM-5/refs/heads/main/resources/logo.svg width=\"15%\"/> </div> <p align=\"center\"> 👋 Join our <a href=\"https://raw.githubusercontent.com/zai-org/GLM-5/refs/heads/main/resources/wechat.png\" target=\" blank\">WeChat</a> or <a href=\"https://discord.gg/QR7SARHRxK\" target=\" blank\">Discord</a> community. <br> 📖 Check out the GLM-5.4 <a href=\"https://z.ai/blog/glm-5.4\" target=\" blank\">blog</a> and GLM-5 <a href=\"https://arxiv.org/abs/2602.15763\" target=\" blank\">Technical report</a>. <br> 📍 Use GLM-5.4 API services on <a href=\"https://docs.z.ai/guides/llm/GLM-5.4\">Z.ai API Platform. </a> </p>",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-27/02-zai-org-glm-5-4.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-27/02-zai-org-glm-5-4.png"
+    },
+    {
+      "id": "hf-2026-12-27-03",
+      "rank": 3,
+      "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "description": "NemoChonk-Nano-95B-A7B-Preview 是 Mistral 系列的一款专家混合模型（MoE），拥有 952 亿总参数及 67 亿活跃参数。得益于其高效的结构设计，该模型能够在单张 GPU 上高效部署，在保持前沿性能的同时显著降低了推理资源门槛。",
+      "source_description": "Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-27/03-mistralai-nemochonk-nano-95b-a7b-preview.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-27/03-mistralai-nemochonk-nano-95b-a7b-preview.png"
+    },
+    {
+      "id": "hf-2026-12-27-04",
+      "rank": 4,
+      "name": "Qwen/Qwen4-35B-A3B",
+      "description": "Qwen4-35B-A3B 是通义千问系列的一款高性能模型，采用多令牌预测（MTP）模块以优化生成速度。该模型与主流推理框架如 vLLM、SGLang 等高度兼容，支持快速集成，适用于大规模生产环境中的长文本生成、复杂逻辑推理及各类下游 NLP 任务。",
+      "source_description": "[!Note] This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. Update (2026/12/07): The Multi-Token Prediction (MTP) module has been updated to improve generation speed; the main model weights remain unchanged, so output quality should be unaffected.",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-27/04-qwen-qwen4-35b-a3b.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-27/04-qwen-qwen4-35b-a3b.png"
+    },
+    {
+      "id": "hf-2026-12-27-05",
+      "rank": 5,
+      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "description": "DeepSeek-V4.1-Flash-1214 是 DeepSeek 推出的轻量级高速模型版本，专为追求低延迟和高并发的应用场景设计。该模型通过精简架构在保持高性能的基础上提升了推理速度，非常适合实时对话系统、自动化代码生成及其他对响应时间敏感的交互任务。",
+      "source_description": "<!-- markdownlint-disable first-line-h1 --> <!-- markdownlint-disable html --> <!-- markdownlint-disable no-duplicate-header -->",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2026-12-27/05-deepseek-ai-deepseek-v4-1-flash-1214.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2026-12-27/05-deepseek-ai-deepseek-v4-1-flash-1214.png"
+    }
+  ]
+}
