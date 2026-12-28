@@ -1,66 +1,20 @@
 {
-  "recordDate": "2026-12-27",
+  "recordDate": "2026-12-28",
   "source": "https://huggingface.co/models?sort=trending",
   "limit": 5,
   "models": [
     {
       "rank": 1,
-      "recordDate": "2026-12-27",
-      "modelCard": "assets/huggingface_model_cards/2026-12-27/01-meta-models-muse-glimmer-1-5-30b.png",
-      "modelName": "meta-models/Muse-Glimmer-1.5-30B",
-      "modelDescription": "Muse-Glimmer-1.5-30B 是 Muse Glimmer 1.5 系列中的一款中等规模模型，提供完整的 BF16 精度权重。该模型定位于高性能通用语言处理，适用于需要平衡算力消耗与输出质量的自然语言生成任务，开发者可通过 Hugging Face 生态进行部署和微调。",
-      "sourceDescription": "This repository: Muse-Glimmer-1.5-30B. Full-precision BF16 weights. All variants are in the Muse Glimmer 1.5 collection.",
-      "modelUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "cardSummary": "",
-      "author": "meta-models",
-      "downloads": 74938,
-      "likes": 2039,
-      "pipelineTag": "image-text-to-text",
-      "lastModified": "2026-12-18T21:19:44.000Z",
-      "numParameters": 29776626688,
-      "availableInferenceProviders": [
-        {
-          "provider": "deepinfra",
-          "modelStatus": "live",
-          "providerId": "meta/muse-glimmer-1.5",
-          "task": "conversational",
-          "features": {
-            "toolCalling": true
-          },
-          "isCheapestPricingOutput": true,
-          "isFastestThroughput": true,
-          "isModelAuthor": false,
-          "tokensPerSecond": 294,
-          "pricingOutput": 1.2
-        },
-        {
-          "provider": "primeintellect",
-          "modelStatus": "live",
-          "providerId": "meta/muse-glimmer-1.5",
-          "task": "conversational",
-          "features": {
-            "toolCalling": true
-          },
-          "isCheapestPricingOutput": false,
-          "isFastestThroughput": false,
-          "isModelAuthor": false,
-          "tokensPerSecond": 284,
-          "pricingOutput": 1.2
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "recordDate": "2026-12-27",
-      "modelCard": "assets/huggingface_model_cards/2026-12-27/02-zai-org-glm-5-4.png",
+      "recordDate": "2026-12-28",
+      "modelCard": "assets/huggingface_model_cards/2026-12-28/01-zai-org-glm-5-4.png",
       "modelName": "zai-org/GLM-5.4",
-      "modelDescription": "GLM-5.4 是由 ZAI 组织推出的最新一代大语言模型，具备较强的上下文处理能力和通用推理性能。该模型通过 API 平台对外提供服务，并配套有详细的技术报告，旨在为企业及开发者提供高可靠的生成式人工智能解决方案，支持多样化的应用场景。",
+      "modelDescription": "GLM-5.4是由zai-org推出的GLM系列语言模型，具备较强的综合处理能力。该模型已通过官方技术报告公开细节，支持在Z.ai API平台上进行部署和调用，适用于各种通用语言任务处理，为开发者提供稳定、高效的AI基础服务支持。",
       "sourceDescription": "<div align=\"center\"> <img src=https://raw.githubusercontent.com/zai-org/GLM-5/refs/heads/main/resources/logo.svg width=\"15%\"/> </div> <p align=\"center\"> 👋 Join our <a href=\"https://raw.githubusercontent.com/zai-org/GLM-5/refs/heads/main/resources/wechat.png\" target=\" blank\">WeChat</a> or <a href=\"https://discord.gg/QR7SARHRxK\" target=\" blank\">Discord</a> community. <br> 📖 Check out the GLM-5.4 <a href=\"https://z.ai/blog/glm-5.4\" target=\" blank\">blog</a> and GLM-5 <a href=\"https://arxiv.org/abs/2602.15763\" target=\" blank\">Technical report</a>. <br> 📍 Use GLM-5.4 API services on <a href=\"https://docs.z.ai/guides/llm/GLM-5.4\">Z.ai API Platform. </a> </p>",
       "modelUrl": "https://huggingface.co/zai-org/GLM-5.4",
       "cardSummary": "",
       "author": "zai-org",
-      "downloads": 11852,
-      "likes": 958,
+      "downloads": 14124,
+      "likes": 1075,
       "pipelineTag": "text-generation",
       "lastModified": "2026-12-23T15:32:13.000Z",
       "numParameters": 753985860610,
@@ -76,7 +30,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 67,
+          "tokensPerSecond": 68,
           "pricingOutput": 4.4
         },
         {
@@ -90,7 +44,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 80,
+          "tokensPerSecond": 78,
           "pricingOutput": 4.4
         },
         {
@@ -104,22 +58,8 @@
           "isCheapestPricingOutput": true,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 94,
+          "tokensPerSecond": 93,
           "pricingOutput": 3.74
-        },
-        {
-          "provider": "mistral",
-          "modelStatus": "live",
-          "providerId": "z-ai/glm-5.4",
-          "task": "conversational",
-          "features": {
-            "toolCalling": true
-          },
-          "isCheapestPricingOutput": false,
-          "isFastestThroughput": false,
-          "isModelAuthor": false,
-          "tokensPerSecond": 95,
-          "pricingOutput": 4.4
         },
         {
           "provider": "parasail",
@@ -132,7 +72,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 80.5,
+          "tokensPerSecond": 170,
           "pricingOutput": 4.4
         },
         {
@@ -146,23 +86,69 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": true,
           "isModelAuthor": false,
-          "tokensPerSecond": 178,
+          "tokensPerSecond": 300,
           "pricingOutput": 4
         }
       ]
     },
     {
+      "rank": 2,
+      "recordDate": "2026-12-28",
+      "modelCard": "assets/huggingface_model_cards/2026-12-28/02-meta-models-muse-glimmer-1-5-30b.png",
+      "modelName": "meta-models/Muse-Glimmer-1.5-30B",
+      "modelDescription": "Muse-Glimmer-1.5-30B是一款参数量为300亿的预训练语言模型，由meta-models开发。该模型提供BF16格式的全精度权重，属于Muse Glimmer 1.5系列产品，旨在提供高性能的推理能力，适用于对精度和模型容量有较高要求的科研或生产环境。",
+      "sourceDescription": "This repository: Muse-Glimmer-1.5-30B. Full-precision BF16 weights. All variants are in the Muse Glimmer 1.5 collection.",
+      "modelUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "cardSummary": "",
+      "author": "meta-models",
+      "downloads": 83905,
+      "likes": 2191,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-18T21:19:44.000Z",
+      "numParameters": 29776626688,
+      "availableInferenceProviders": [
+        {
+          "provider": "deepinfra",
+          "modelStatus": "live",
+          "providerId": "meta/muse-glimmer-1.5",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": true,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 254,
+          "pricingOutput": 1.2
+        },
+        {
+          "provider": "primeintellect",
+          "modelStatus": "live",
+          "providerId": "meta/muse-glimmer-1.5",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": true,
+          "isModelAuthor": false,
+          "tokensPerSecond": 334,
+          "pricingOutput": 1.2
+        }
+      ]
+    },
+    {
       "rank": 3,
-      "recordDate": "2026-12-27",
-      "modelCard": "assets/huggingface_model_cards/2026-12-27/03-mistralai-nemochonk-nano-95b-a7b-preview.png",
+      "recordDate": "2026-12-28",
+      "modelCard": "assets/huggingface_model_cards/2026-12-28/03-mistralai-nemochonk-nano-95b-a7b-preview.png",
       "modelName": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "modelDescription": "NemoChonk-Nano-95B-A7B-Preview 是 Mistral 系列的一款专家混合模型（MoE），拥有 952 亿总参数及 67 亿活跃参数。得益于其高效的结构设计，该模型能够在单张 GPU 上高效部署，在保持前沿性能的同时显著降低了推理资源门槛。",
+      "modelDescription": "NemoChonk-Nano-95B-A7B-Preview是Mistral推出的混合专家（MoE）架构模型，包含952亿总参数和67亿激活参数。其设计目标是在保持行业领先性能的同时优化推理成本，仅需单张GPU即可运行，非常适合计算资源有限但需要高性能处理的任务。",
       "sourceDescription": "Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.",
       "modelUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "cardSummary": "",
       "author": "mistralai",
-      "downloads": 49818,
-      "likes": 2856,
+      "downloads": 52407,
+      "likes": 2972,
       "pipelineTag": "image-text-to-text",
       "lastModified": "2026-12-21T09:41:08.000Z",
       "numParameters": null,
@@ -178,23 +164,23 @@
           "isCheapestPricingOutput": true,
           "isFastestThroughput": true,
           "isModelAuthor": true,
-          "tokensPerSecond": 237,
+          "tokensPerSecond": 232,
           "pricingOutput": 0.15
         }
       ]
     },
     {
       "rank": 4,
-      "recordDate": "2026-12-27",
-      "modelCard": "assets/huggingface_model_cards/2026-12-27/04-qwen-qwen4-35b-a3b.png",
+      "recordDate": "2026-12-28",
+      "modelCard": "assets/huggingface_model_cards/2026-12-28/04-qwen-qwen4-35b-a3b.png",
       "modelName": "Qwen/Qwen4-35B-A3B",
-      "modelDescription": "Qwen4-35B-A3B 是通义千问系列的一款高性能模型，采用多令牌预测（MTP）模块以优化生成速度。该模型与主流推理框架如 vLLM、SGLang 等高度兼容，支持快速集成，适用于大规模生产环境中的长文本生成、复杂逻辑推理及各类下游 NLP 任务。",
+      "modelDescription": "Qwen4-35B-A3B是Qwen系列后训练模型，适配Transformers、vLLM及SGLang等主流框架。该版本优化了多token预测（MTP）模块以提升生成速度，在保持模型输出质量不变的前提下，大幅增强了推理效率，适用于对吞吐量和延迟有要求的生产场景。",
       "sourceDescription": "[!Note] This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. Update (2026/12/07): The Multi-Token Prediction (MTP) module has been updated to improve generation speed; the main model weights remain unchanged, so output quality should be unaffected.",
       "modelUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "cardSummary": "",
       "author": "Qwen",
-      "downloads": 552260,
-      "likes": 11845,
+      "downloads": 567520,
+      "likes": 11984,
       "pipelineTag": "image-text-to-text",
       "lastModified": "2026-12-08T06:25:25.000Z",
       "numParameters": 56823261843,
@@ -208,9 +194,9 @@
             "toolCalling": true
           },
           "isCheapestPricingOutput": false,
-          "isFastestThroughput": false,
+          "isFastestThroughput": true,
           "isModelAuthor": false,
-          "tokensPerSecond": 230,
+          "tokensPerSecond": 194,
           "pricingOutput": 0.36
         },
         {
@@ -224,7 +210,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 206,
+          "tokensPerSecond": 180,
           "pricingOutput": 0.36
         },
         {
@@ -238,7 +224,7 @@
           "isCheapestPricingOutput": true,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 73,
+          "tokensPerSecond": 67,
           "pricingOutput": 0.27
         },
         {
@@ -250,25 +236,25 @@
             "toolCalling": true
           },
           "isCheapestPricingOutput": false,
-          "isFastestThroughput": true,
+          "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 306,
+          "tokensPerSecond": 146,
           "pricingOutput": 0.36
         }
       ]
     },
     {
       "rank": 5,
-      "recordDate": "2026-12-27",
-      "modelCard": "assets/huggingface_model_cards/2026-12-27/05-deepseek-ai-deepseek-v4-1-flash-1214.png",
+      "recordDate": "2026-12-28",
+      "modelCard": "assets/huggingface_model_cards/2026-12-28/05-deepseek-ai-deepseek-v4-1-flash-1214.png",
       "modelName": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "modelDescription": "DeepSeek-V4.1-Flash-1214 是 DeepSeek 推出的轻量级高速模型版本，专为追求低延迟和高并发的应用场景设计。该模型通过精简架构在保持高性能的基础上提升了推理速度，非常适合实时对话系统、自动化代码生成及其他对响应时间敏感的交互任务。",
+      "modelDescription": "DeepSeek-V4.1-Flash-1214是DeepSeek推出的Flash版本模型，专注于高效能的生成任务。作为V4.1系列的一员，该模型在推理速度和资源占用方面进行了针对性优化，旨在为用户提供快速的响应能力，适用于对实时交互需求较高的各类AI应用场景。",
       "sourceDescription": "<!-- markdownlint-disable first-line-h1 --> <!-- markdownlint-disable html --> <!-- markdownlint-disable no-duplicate-header -->",
       "modelUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "cardSummary": "",
       "author": "deepseek-ai",
-      "downloads": 222338,
-      "likes": 5218,
+      "downloads": 235891,
+      "likes": 5329,
       "pipelineTag": "image-text-to-text",
       "lastModified": "2026-12-14T15:00:11.000Z",
       "numParameters": 763205315794,
@@ -282,10 +268,10 @@
             "toolCalling": true
           },
           "isCheapestPricingOutput": false,
-          "isFastestThroughput": false,
+          "isFastestThroughput": true,
           "isModelAuthor": false,
-          "tokensPerSecond": 212,
-          "pricingOutput": 1.3
+          "tokensPerSecond": 221,
+          "pricingOutput": 0.77
         },
         {
           "provider": "cloudflare",
@@ -298,7 +284,7 @@
           "isCheapestPricingOutput": true,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 104,
+          "tokensPerSecond": 110,
           "pricingOutput": 0.2
         },
         {
@@ -312,7 +298,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 175,
+          "tokensPerSecond": 178,
           "pricingOutput": 0.375
         },
         {
@@ -324,9 +310,9 @@
             "toolCalling": true
           },
           "isCheapestPricingOutput": false,
-          "isFastestThroughput": true,
+          "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 224,
+          "tokensPerSecond": 216,
           "pricingOutput": 0.6
         },
         {
@@ -340,7 +326,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 147,
+          "tokensPerSecond": 140,
           "pricingOutput": 0.294
         },
         {
@@ -354,7 +340,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 178,
+          "tokensPerSecond": 169,
           "pricingOutput": 0.6
         },
         {
@@ -368,7 +354,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 84,
+          "tokensPerSecond": 107.5,
           "pricingOutput": 0.6
         },
         {
@@ -382,7 +368,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 173,
+          "tokensPerSecond": 118,
           "pricingOutput": 0.3
         },
         {
@@ -396,7 +382,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 184,
+          "tokensPerSecond": 158,
           "pricingOutput": 0.3
         },
         {
@@ -410,7 +396,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 215,
+          "tokensPerSecond": 210,
           "pricingOutput": 0.42
         },
         {
@@ -424,7 +410,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 211,
+          "tokensPerSecond": 210,
           "pricingOutput": 0.48
         },
         {
@@ -438,7 +424,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 172,
+          "tokensPerSecond": 166,
           "pricingOutput": 0.4
         },
         {
@@ -452,7 +438,7 @@
           "isCheapestPricingOutput": false,
           "isFastestThroughput": false,
           "isModelAuthor": false,
-          "tokensPerSecond": 141,
+          "tokensPerSecond": 203,
           "pricingOutput": 0.24
         }
       ]
