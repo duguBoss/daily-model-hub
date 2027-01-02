@@ -1,0 +1,115 @@
+{
+  "date": "2027-01-02",
+  "title": "🔥Tinyasr重磅发布是一个轻量级能力再升级",
+  "covers": [
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2027-01-02/01-telegrammessenger-tinyasr.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2027-01-02/02-openbmb-minicpm-o-5-5.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2027-01-02/03-qwen-qwen4-35b-a3b.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2027-01-02/04-sand-ai-magi-2.png",
+    "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2027-01-02/05-neuphonic-neutts-mini-1.png"
+  ],
+  "songs": [
+    {
+      "name": "TinyASR",
+      "artist": "TelegramMessenger"
+    },
+    {
+      "name": "MiniCPM-o-5_5",
+      "artist": "openbmb"
+    },
+    {
+      "name": "Qwen4-35B-A3B",
+      "artist": "Qwen"
+    },
+    {
+      "name": "MAGI-2",
+      "artist": "sand-ai"
+    },
+    {
+      "name": "neutts-mini-1",
+      "artist": "neuphonic"
+    }
+  ],
+  "weixin_html": "<section data-side-margin=\"0\" style=\"margin:0;padding:0;width:100%;box-sizing:border-box;background-color:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.75;color:#1f2937;overflow:hidden;\"><section style=\"margin:0;padding:0;width:100%;\"><img src=\"https://mmbiz.qpic.cn/mmbiz_gif/xm1dT1jCe8lIO3P2oFVtd1x040PKGCRPN033gUTrHQQz0Licdqug5X1QgUPQBRCicoTqdYMrpgk7etibXLkK9rwcg/0?wx_fmt=gif&amp;from=appmsg\" alt=\"关注提示\" style=\"display:block;width:100%;height:auto;border:0;\" /></section><section style=\"margin:0;padding:24px 0 8px;background:linear-gradient(180deg,#fff8f1 0%,#ffffff 100%);\"><section style=\"margin:0;padding:0 16px 20px;\"><p style=\"margin:0 0 10px;font-size:12px;line-height:1.4;color:#f97316;letter-spacing:0.08em;font-weight:700;text-transform:uppercase;\">Daily Model Hub</p><h1 style=\"margin:0;font-size:22px;line-height:1.4;color:#111827;font-weight:800;\">每日精选HuggingFace热门模型</h1><p style=\"margin:12px 0 0;font-size:13px;line-height:1.6;color:#6b7280;\">2027-01-02 · Hugging Face 热门模型速览</p></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#1 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2027-01-02/01-telegrammessenger-tinyasr.png\" alt=\"TelegramMessenger/TinyASR\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">TelegramMessenger/TinyASR</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">TinyASR 是一个轻量级语音识别库，提供了一系列经过 INT4 量化处理的 Zipformer 模型。该模型支持全球 75 种语言，单模型体积仅为 30-38 MiB，能够提供具备竞争力的识别精度，非常适合部署在移动设备、桌面端及浏览器（WebAssembly）等资源受限的环境中。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#2 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2027-01-02/02-openbmb-minicpm-o-5-5.png\" alt=\"openbmb/MiniCPM-o-5_5\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">openbmb/MiniCPM-o-5_5</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">MiniCPM-o-5.5 是由面壁智能开发的多模态大模型，定位为轻量高效的“小钢炮”。该模型在保持紧凑架构的同时，具备强大的视觉与文本理解及交互能力，旨在为移动端及边缘设备提供高性能的本地化多模态处理方案，支持各种复杂的视觉识别与交互任务。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#3 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2027-01-02/03-qwen-qwen4-35b-a3b.png\" alt=\"Qwen/Qwen4-35B-A3B\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">Qwen/Qwen4-35B-A3B</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">Qwen4-35B-A3B 是 Qwen 系列的后训练模型，适配 Hugging Face Transformers、vLLM 及 SGLang 等主流框架。该模型通过集成多 Token 预测（MTP）模块，显著提升了推理生成速度，同时保持了高质量的输出水准，适用于各类需要高性能计算的文本生成与处理场景。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#4 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2027-01-02/04-sand-ai-magi-2.png\" alt=\"sand-ai/MAGI-2\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">sand-ai/MAGI-2</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">MAGI-2 是由 sand-ai 开发并在 ModelScope 上发布的大型模型。该模型致力于提供先进的生成式 AI 功能，旨在提升复杂任务的处理效率与输出质量。尽管具体领域参数有所收敛，但其架构设计使其在自动化处理及智能交互场景中展现出较强的应用潜力和行业适用性。</p></section></section><section style=\"margin:0 0 24px;padding:0;width:100%;background-color:#ffffff;border-top:1px solid #f3f4f6;border-bottom:1px solid #f3f4f6;\"><section style=\"display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%);\"><span style=\"font-size:14px;line-height:1.4;color:#ffffff;font-weight:700;\">#5 Trending Model</span><span style=\"font-size:12px;line-height:1.4;color:rgba(255,255,255,0.88);\">Hugging Face</span></section><section style=\"margin:0;padding:0;width:100%;line-height:0;\"><img src=\"https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2027-01-02/05-neuphonic-neutts-mini-1.png\" alt=\"neuphonic/neutts-mini-1\" style=\"display:block;width:100%;height:auto;border:0;margin:0;padding:0;\" /></section><section style=\"margin:0;padding:16px 16px 18px;background-color:#ffffff;\"><h2 style=\"margin:0 0 10px;font-size:19px;line-height:1.45;color:#111827;font-weight:700;word-break:break-word;\">neuphonic/neutts-mini-1</h2><p style=\"margin:0 0 14px;font-size:14px;line-height:1.85;color:#374151;text-align:left;word-break:break-word;\">neutts-mini-1 是由 Neuphonic 开发的语音合成（TTS）模型。该模型核心设计目标是实现更快的处理速度与更小的体积，专注于终端侧的语音 AI 能力建设。它非常适合集成到需要实时音频输出且对设备性能、功耗有严格要求的嵌入式或移动应用场景中。</p></section></section></section><section style=\"margin:0;padding:0;width:100%;\"><img src=\"https://mmbiz.qpic.cn/mmbiz_gif/qHfXxy1pes1eXWicJWxHTLGxL323Gh029A2JkOLQP3EibEUYlkLeB2vgvuhnUoyqoPg1etjxySFodeOgR45dHqS2s2kZ8KyjA65MCPMPbBBGo/0?wx_fmt=gif\" alt=\"底部引导\" style=\"display:block;width:100%;height:auto;border:0;\" /></section></section>",
+  "generation": {
+    "ai_enabled": true,
+    "ai_success": true,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite-preview",
+    "error": "",
+    "fallback_used": false,
+    "model_count": 5,
+    "generated_at": "2027-01-02T02:28:09.896944"
+  },
+  "source_top_urls": [
+    "https://huggingface.co/TelegramMessenger/TinyASR",
+    "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/sand-ai/MAGI-2",
+    "https://huggingface.co/neuphonic/neutts-mini-1"
+  ],
+  "new_urls": [
+    "https://huggingface.co/TelegramMessenger/TinyASR",
+    "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/sand-ai/MAGI-2",
+    "https://huggingface.co/neuphonic/neutts-mini-1"
+  ],
+  "models": [
+    {
+      "id": "hf-2027-01-02-01",
+      "rank": 1,
+      "name": "TelegramMessenger/TinyASR",
+      "description": "TinyASR 是一个轻量级语音识别库，提供了一系列经过 INT4 量化处理的 Zipformer 模型。该模型支持全球 75 种语言，单模型体积仅为 30-38 MiB，能够提供具备竞争力的识别精度，非常适合部署在移动设备、桌面端及浏览器（WebAssembly）等资源受限的环境中。",
+      "source_description": "tinyasr is a lightweight speech recognition library and collection of quantized INT4 Zipformer models (with corresponding float32 checkpoints) bringing competitive, multilingual ASR accuracy at a tiny download size ( 30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2027-01-02/01-telegrammessenger-tinyasr.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2027-01-02/01-telegrammessenger-tinyasr.png"
+    },
+    {
+      "id": "hf-2027-01-02-02",
+      "rank": 2,
+      "name": "openbmb/MiniCPM-o-5_5",
+      "description": "MiniCPM-o-5.5 是由面壁智能开发的多模态大模型，定位为轻量高效的“小钢炮”。该模型在保持紧凑架构的同时，具备强大的视觉与文本理解及交互能力，旨在为移动端及边缘设备提供高性能的本地化多模态处理方案，支持各种复杂的视觉识别与交互任务。",
+      "source_description": "<p align=\"center\"> <a href=\"https://github.com/OpenBMB/MiniCPM-o\"><img src=\"https://raw.githubusercontent.com/OpenBMB/MiniCPM-OCR/main/assets/minicpm-ocr/minicpm-logo.jpg\" width=\"300\" alt=\"面壁小钢炮 · MiniCPM\"></a> </p>",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2027-01-02/02-openbmb-minicpm-o-5-5.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2027-01-02/02-openbmb-minicpm-o-5-5.png"
+    },
+    {
+      "id": "hf-2027-01-02-03",
+      "rank": 3,
+      "name": "Qwen/Qwen4-35B-A3B",
+      "description": "Qwen4-35B-A3B 是 Qwen 系列的后训练模型，适配 Hugging Face Transformers、vLLM 及 SGLang 等主流框架。该模型通过集成多 Token 预测（MTP）模块，显著提升了推理生成速度，同时保持了高质量的输出水准，适用于各类需要高性能计算的文本生成与处理场景。",
+      "source_description": "[!Note] This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. Update (2026/12/07): The Multi-Token Prediction (MTP) module has been updated to improve generation speed; the main model weights remain unchanged, so output quality should be unaffected.",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2027-01-02/03-qwen-qwen4-35b-a3b.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2027-01-02/03-qwen-qwen4-35b-a3b.png"
+    },
+    {
+      "id": "hf-2027-01-02-04",
+      "rank": 4,
+      "name": "sand-ai/MAGI-2",
+      "description": "MAGI-2 是由 sand-ai 开发并在 ModelScope 上发布的大型模型。该模型致力于提供先进的生成式 AI 功能，旨在提升复杂任务的处理效率与输出质量。尽管具体领域参数有所收敛，但其架构设计使其在自动化处理及智能交互场景中展现出较强的应用潜力和行业适用性。",
+      "source_description": "<p align=\"center\"> <a href=\"https://modelscope.cn/models/sand-ai/MAGI-2\"><img alt=\"ModelScope\" src=\"https://img.shields.io/badge/ModelScope-MAGI--2-624aff?logo=modelscope\"></a> </p>",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2027-01-02/04-sand-ai-magi-2.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2027-01-02/04-sand-ai-magi-2.png"
+    },
+    {
+      "id": "hf-2027-01-02-05",
+      "rank": 5,
+      "name": "neuphonic/neutts-mini-1",
+      "description": "neutts-mini-1 是由 Neuphonic 开发的语音合成（TTS）模型。该模型核心设计目标是实现更快的处理速度与更小的体积，专注于终端侧的语音 AI 能力建设。它非常适合集成到需要实时音频输出且对设备性能、功耗有严格要求的嵌入式或移动应用场景中。",
+      "source_description": "Created by Neuphonic - building faster, smaller, on-device voice AI",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "card_summary": "",
+      "image_path": "assets/huggingface_model_cards/2027-01-02/05-neuphonic-neutts-mini-1.png",
+      "cover_url": "https://raw.githubusercontent.com/duguBoss/daily-model-hub/main/assets/huggingface_model_cards/2027-01-02/05-neuphonic-neutts-mini-1.png"
+    }
+  ]
+}

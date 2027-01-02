@@ -1,0 +1,135 @@
+{
+  "recordDate": "2027-01-02",
+  "source": "https://huggingface.co/models?sort=trending",
+  "limit": 5,
+  "models": [
+    {
+      "rank": 1,
+      "recordDate": "2027-01-02",
+      "modelCard": "assets/huggingface_model_cards/2027-01-02/01-telegrammessenger-tinyasr.png",
+      "modelName": "TelegramMessenger/TinyASR",
+      "modelDescription": "TinyASR 是一个轻量级语音识别库，提供了一系列经过 INT4 量化处理的 Zipformer 模型。该模型支持全球 75 种语言，单模型体积仅为 30-38 MiB，能够提供具备竞争力的识别精度，非常适合部署在移动设备、桌面端及浏览器（WebAssembly）等资源受限的环境中。",
+      "sourceDescription": "tinyasr is a lightweight speech recognition library and collection of quantized INT4 Zipformer models (with corresponding float32 checkpoints) bringing competitive, multilingual ASR accuracy at a tiny download size ( 30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "modelUrl": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "cardSummary": "",
+      "author": "TelegramMessenger",
+      "downloads": 284439,
+      "likes": 4250,
+      "pipelineTag": "automatic-speech-recognition",
+      "lastModified": "2027-01-01T11:37:33.000Z",
+      "numParameters": null,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 2,
+      "recordDate": "2027-01-02",
+      "modelCard": "assets/huggingface_model_cards/2027-01-02/02-openbmb-minicpm-o-5-5.png",
+      "modelName": "openbmb/MiniCPM-o-5_5",
+      "modelDescription": "MiniCPM-o-5.5 是由面壁智能开发的多模态大模型，定位为轻量高效的“小钢炮”。该模型在保持紧凑架构的同时，具备强大的视觉与文本理解及交互能力，旨在为移动端及边缘设备提供高性能的本地化多模态处理方案，支持各种复杂的视觉识别与交互任务。",
+      "sourceDescription": "<p align=\"center\"> <a href=\"https://github.com/OpenBMB/MiniCPM-o\"><img src=\"https://raw.githubusercontent.com/OpenBMB/MiniCPM-OCR/main/assets/minicpm-ocr/minicpm-logo.jpg\" width=\"300\" alt=\"面壁小钢炮 · MiniCPM\"></a> </p>",
+      "modelUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "cardSummary": "",
+      "author": "openbmb",
+      "downloads": 6204,
+      "likes": 1097,
+      "pipelineTag": "any-to-any",
+      "lastModified": "2026-12-31T11:03:29.000Z",
+      "numParameters": 35944829138,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 3,
+      "recordDate": "2027-01-02",
+      "modelCard": "assets/huggingface_model_cards/2027-01-02/03-qwen-qwen4-35b-a3b.png",
+      "modelName": "Qwen/Qwen4-35B-A3B",
+      "modelDescription": "Qwen4-35B-A3B 是 Qwen 系列的后训练模型，适配 Hugging Face Transformers、vLLM 及 SGLang 等主流框架。该模型通过集成多 Token 预测（MTP）模块，显著提升了推理生成速度，同时保持了高质量的输出水准，适用于各类需要高性能计算的文本生成与处理场景。",
+      "sourceDescription": "[!Note] This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. Update (2026/12/07): The Multi-Token Prediction (MTP) module has been updated to improve generation speed; the main model weights remain unchanged, so output quality should be unaffected.",
+      "modelUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "cardSummary": "",
+      "author": "Qwen",
+      "downloads": 657885,
+      "likes": 12861,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": "2026-12-08T06:25:25.000Z",
+      "numParameters": 56823261843,
+      "availableInferenceProviders": [
+        {
+          "provider": "coreweave",
+          "modelStatus": "live",
+          "providerId": "qwen/qwen4-35b-a3b",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 145,
+          "pricingOutput": 0.36
+        },
+        {
+          "provider": "featherless-ai",
+          "modelStatus": "live",
+          "providerId": "qwen/qwen4-35b-a3b",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": true,
+          "isFastestThroughput": false,
+          "isModelAuthor": false,
+          "tokensPerSecond": 47,
+          "pricingOutput": 0.27
+        },
+        {
+          "provider": "primeintellect",
+          "modelStatus": "live",
+          "providerId": "qwen/qwen4-35b-a3b",
+          "task": "conversational",
+          "features": {
+            "toolCalling": true
+          },
+          "isCheapestPricingOutput": false,
+          "isFastestThroughput": true,
+          "isModelAuthor": false,
+          "tokensPerSecond": 274,
+          "pricingOutput": 0.36
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "recordDate": "2027-01-02",
+      "modelCard": "assets/huggingface_model_cards/2027-01-02/04-sand-ai-magi-2.png",
+      "modelName": "sand-ai/MAGI-2",
+      "modelDescription": "MAGI-2 是由 sand-ai 开发并在 ModelScope 上发布的大型模型。该模型致力于提供先进的生成式 AI 功能，旨在提升复杂任务的处理效率与输出质量。尽管具体领域参数有所收敛，但其架构设计使其在自动化处理及智能交互场景中展现出较强的应用潜力和行业适用性。",
+      "sourceDescription": "<p align=\"center\"> <a href=\"https://modelscope.cn/models/sand-ai/MAGI-2\"><img alt=\"ModelScope\" src=\"https://img.shields.io/badge/ModelScope-MAGI--2-624aff?logo=modelscope\"></a> </p>",
+      "modelUrl": "https://huggingface.co/sand-ai/MAGI-2",
+      "cardSummary": "",
+      "author": "sand-ai",
+      "downloads": 3198,
+      "likes": 760,
+      "pipelineTag": "text-to-video",
+      "lastModified": "2027-01-01T14:36:59.000Z",
+      "numParameters": 482259460480,
+      "availableInferenceProviders": []
+    },
+    {
+      "rank": 5,
+      "recordDate": "2027-01-02",
+      "modelCard": "assets/huggingface_model_cards/2027-01-02/05-neuphonic-neutts-mini-1.png",
+      "modelName": "neuphonic/neutts-mini-1",
+      "modelDescription": "neutts-mini-1 是由 Neuphonic 开发的语音合成（TTS）模型。该模型核心设计目标是实现更快的处理速度与更小的体积，专注于终端侧的语音 AI 能力建设。它非常适合集成到需要实时音频输出且对设备性能、功耗有严格要求的嵌入式或移动应用场景中。",
+      "sourceDescription": "Created by Neuphonic - building faster, smaller, on-device voice AI",
+      "modelUrl": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "cardSummary": "",
+      "author": "neuphonic",
+      "downloads": 24637,
+      "likes": 1107,
+      "pipelineTag": "text-to-speech",
+      "lastModified": "2026-12-29T13:34:34.000Z",
+      "numParameters": 37043409,
+      "availableInferenceProviders": []
+    }
+  ]
+}
